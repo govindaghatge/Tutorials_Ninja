@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="testCases.Validate_working_of_Login_page_functionality">
+        <methods>
+          <include name="TC_Login_010_Verify_Login_with_invalid_email_and_invalid_password"/>
+          <include name="TC_Login_008_Verify_Login_with_invalid_email_and_valid_password"/>
+          <include name="TC_Login_009_Verify_Login_with_valid_email_and_invalid_password"/>
+          <include name="TC_Login_007_Verify_login_with_Email_and_Password_field_blank"/>
+          <include name="tearDown"/>
+          <include name="Setup"/>
+        </methods>
+      </class> <!-- testCases.Validate_working_of_Login_page_functionality -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->
