@@ -12,7 +12,8 @@
   	<parameter name="browser" value="chrome"/>
   
         <classes>
-        	<class name="testCases.Validate_working_of_Login_page_functionality"/>
+        	<class name="testCases.Validate_working_of_Login_page_functionalityDDT"/>
+        	<class name="testCases.Validate_working_of_Account_Registration_functionality"/>
         </classes>
   
   </test> <!-- Testng -->

@@ -20,18 +20,15 @@ public class LoginPage extends PageBase
 	 @FindBy(xpath="//input[@type='submit']")
 	 WebElement LoginButton;
 	 
-	 @FindBy(xpath="//h2[text()='My Account']")
-	 WebElement ConfirmMsg;
-	 
 	 @FindBy(xpath="//div[text()='Warning: No match for E-Mail Address and/or Password.']")
 	 WebElement ConfirmMsg2;
 	 
-	 public void EnterMail(String email)
+	 public void SetEmail(String email)
 	 {
 		 Email.sendKeys(email);
 	 }
 	 
-	 public void EnterPassword(String password)
+	 public void SetPassword(String password)
 	 {
 		 Password.sendKeys(password);
 	 }
@@ -39,18 +36,6 @@ public class LoginPage extends PageBase
 	 public void ClickLoginBtn()
 	 {
 		 LoginButton.click();
-	 }
-	 
-	 public String ConfirmMsg()
-	 {
-	   try
-	   {
-		   return ConfirmMsg.getText();
-	   }
-	   catch(Exception e)
-	   {
-		 return e.getMessage();   
-	   }
 	 }
 	 
 	 public String ConfirmMsg2()
@@ -64,4 +49,6 @@ public class LoginPage extends PageBase
 		 return e.getMessage();   
 	   }
 	 }
+
+	
 }

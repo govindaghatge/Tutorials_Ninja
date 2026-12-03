@@ -17,13 +17,22 @@ public class HomePage extends PageBase
       @FindBy(xpath="//a[text()='Login']")
       WebElement ClkLogin;
       
+      @FindBy(xpath="//a[text()='Register']")
+      WebElement ClkRegister;
+      
       public void ClickMyAccount()
       {
     	  ClkMyAccount.click();
+      }
+      
+      public void ClickRegister()
+      {
+    	  ClkRegister.click();
       }
       
       public void ClickLogin()
       {
     	  ClkLogin.click();
       }
+      
 }

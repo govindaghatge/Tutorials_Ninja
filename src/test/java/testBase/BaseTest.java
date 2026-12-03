@@ -43,7 +43,7 @@ public class BaseTest
 		     driver.manage().deleteAllCookies();
 		     driver.manage().window().maximize();
 		     driver.get(p.getProperty("weburl"));
-		     driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		     driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
 		}
 	    
 	    @AfterClass
