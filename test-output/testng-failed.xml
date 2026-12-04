@@ -8,16 +8,9 @@
     <parameter name="os" value="Windows"/>
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="testCases.Validate_working_of_Login_page_functionalityDDT">
-        <methods>
-          <include name="VerifyLoginTest" invocation-numbers="1 2 3 4 5 6"/>
-          <include name="tearDown"/>
-          <include name="Setup"/>
-        </methods>
-      </class> <!-- testCases.Validate_working_of_Login_page_functionalityDDT -->
       <class name="testCases.Validate_working_of_Account_Registration_functionality">
         <methods>
-          <include name="VerifyRegistrationTest" invocation-numbers="0 1 2 3 4 5 6 7 8 9"/>
+          <include name="VerifyRegistrationTest" invocation-numbers="9"/>
           <include name="tearDown"/>
           <include name="Setup"/>
         </methods>

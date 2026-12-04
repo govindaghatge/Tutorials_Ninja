@@ -38,6 +38,9 @@ public class RegistrationPage extends PageBase
 	 @FindBy(xpath="//input[@class='btn btn-primary']")
 	 WebElement ClkContinueBtn;
 	 
+	 @FindBy(xpath="//div//h1[text()='Register Account']")
+	 WebElement ConfirmationMsg;
+	 
 	 public void SetFirstName(String Fname)
 	 {
 		 txt_FirstName.sendKeys(Fname);
@@ -81,6 +84,18 @@ public class RegistrationPage extends PageBase
 	 public void ClickContinueBtn()
 	 {
 		 ClkContinueBtn.click();
+	 }
+	 
+	 public boolean OnRegistrationPageConfirmation()
+	 {
+	   try
+	   {
+		   return (ConfirmationMsg.isDisplayed());
+	   }
+	   catch(Exception e)
+	   {
+		 return false;   
+	   }
 	 }
 	 
 }

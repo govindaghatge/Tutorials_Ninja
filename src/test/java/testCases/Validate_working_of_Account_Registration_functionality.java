@@ -11,7 +11,7 @@ import testBase.BaseTest;
 public class Validate_working_of_Account_Registration_functionality extends BaseTest
 {
 	@Test(dataProvider="RegistrationData", dataProviderClass=utilities.DataProviders.class)
-	public void VerifyRegistrationTest(String FirstName, String LastName, String email, String Telephone, String password, String Password_Confirm, String exp_result) throws InterruptedException
+	public void VerifyRegistrationTest(String FirstName, String LastName, String email, String Telephone, String password, String Password_Confirm, String exp_result)
 	{
 		try 
 		{
@@ -39,6 +39,8 @@ public class Validate_working_of_Account_Registration_functionality extends Base
 			RegistrationConfirmationPage Rcp = new RegistrationConfirmationPage(driver);
 			boolean targetPage = Rcp.getRegistrationConfirmation();
 			
+			boolean OnRegisterPage = Rp.OnRegistrationPageConfirmation();
+			
 			if(exp_result.equalsIgnoreCase("Valid"))
 			{
 				if(targetPage==true)
@@ -54,14 +56,14 @@ public class Validate_working_of_Account_Registration_functionality extends Base
 			
 			if(exp_result.equalsIgnoreCase("Invalid"))
 			{
-				if(targetPage==true)
+				if(OnRegisterPage==true)
 				{
-					Rcp.ClickLogout();
-					Assert.assertTrue(false);
+					Assert.assertTrue(true);
 				}
 				else
 				{
-				Assert.assertTrue(true);
+					Rcp.ClickLogout();
+					Assert.assertTrue(false);
 				}
 			}
 			
@@ -75,6 +77,5 @@ public class Validate_working_of_Account_Registration_functionality extends Base
 		{
 			logger.info("** Finished Login Test **");
 		}
-		Thread.sleep(3000);
 	}
 }
