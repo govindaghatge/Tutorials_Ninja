@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="17" passed="17" failed="0" skipped="0">
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-04T17:09:58 IST" name="Suite" finished-at="2026-12-04T17:13:30 IST" duration-ms="211643">
+  <suite started-at="2026-12-04T19:06:19 IST" name="Suite" finished-at="2026-12-04T19:07:02 IST" duration-ms="42472">
     <groups>
     </groups>
-    <test started-at="2026-12-04T17:09:58 IST" name="Testng" finished-at="2026-12-04T17:13:30 IST" duration-ms="211643">
+    <test started-at="2026-12-04T19:06:19 IST" name="Testng" finished-at="2026-12-04T19:07:02 IST" duration-ms="42472">
       <class name="testCases.Validate_working_of_Account_Registration_functionality">
-        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-04T17:12:20 IST" name="Setup" finished-at="2026-12-04T17:12:23 IST" duration-ms="2572" status="PASS">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-04T19:06:20 IST" name="Setup" finished-at="2026-12-04T19:06:24 IST" duration-ms="3924" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -23,7 +23,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Setup -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-04T17:12:24 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T17:12:30 IST" duration-ms="5435" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-04T19:06:26 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T19:06:29 IST" duration-ms="2496" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -64,7 +64,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-04T17:12:30 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T17:12:34 IST" duration-ms="4677" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-04T19:06:29 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T19:06:30 IST" duration-ms="1348" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -78,7 +78,7 @@
             </param>
             <param index="2">
               <value>
-                <![CDATA[Register12@g.com]]>
+                <![CDATA[Register15@g.com]]>
               </value>
             </param>
             <param index="3">
@@ -105,7 +105,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-04T17:12:34 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T17:12:38 IST" duration-ms="4129" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-04T19:06:30 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T19:06:31 IST" duration-ms="943" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -119,7 +119,7 @@
             </param>
             <param index="2">
               <value>
-                <![CDATA[Register12@g.com]]>
+                <![CDATA[Register15@g.com]]>
               </value>
             </param>
             <param index="3">
@@ -146,7 +146,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-04T17:12:38 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T17:12:43 IST" duration-ms="4250" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-04T19:06:31 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T19:06:32 IST" duration-ms="1006" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -187,7 +187,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-04T17:12:43 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T17:12:47 IST" duration-ms="4376" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-04T19:06:32 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T19:06:33 IST" duration-ms="913" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -201,7 +201,7 @@
             </param>
             <param index="2">
               <value>
-                <![CDATA[Register12@g.com]]>
+                <![CDATA[Register15@g.com]]>
               </value>
             </param>
             <param index="3">
@@ -228,7 +228,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-04T17:12:47 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T17:12:52 IST" duration-ms="4579" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-04T19:06:33 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T19:06:34 IST" duration-ms="1018" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -242,7 +242,7 @@
             </param>
             <param index="2">
               <value>
-                <![CDATA[Register12@g.com]]>
+                <![CDATA[Register15@g.com]]>
               </value>
             </param>
             <param index="3">
@@ -269,7 +269,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-04T17:12:52 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T17:12:56 IST" duration-ms="3989" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-04T19:06:34 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T19:06:37 IST" duration-ms="2602" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -283,7 +283,7 @@
             </param>
             <param index="2">
               <value>
-                <![CDATA[Register12@g.com]]>
+                <![CDATA[Register15@g.com]]>
               </value>
             </param>
             <param index="3">
@@ -310,7 +310,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-04T17:12:56 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T17:12:59 IST" duration-ms="3754" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-04T19:06:37 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T19:06:38 IST" duration-ms="867" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -324,7 +324,7 @@
             </param>
             <param index="2">
               <value>
-                <![CDATA[Register12g.com]]>
+                <![CDATA[Register15g.com]]>
               </value>
             </param>
             <param index="3">
@@ -351,7 +351,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-04T17:12:59 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T17:13:03 IST" duration-ms="4083" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-04T19:06:38 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T19:06:39 IST" duration-ms="1329" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -365,7 +365,7 @@
             </param>
             <param index="2">
               <value>
-                <![CDATA[Register12@g.com]]>
+                <![CDATA[Register15@g.com]]>
               </value>
             </param>
             <param index="3">
@@ -392,7 +392,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-04T17:13:03 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T17:13:30 IST" duration-ms="26194" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-04T19:06:39 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-04T19:07:02 IST" duration-ms="22532" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -406,7 +406,7 @@
             </param>
             <param index="2">
               <value>
-                <![CDATA[Register12@g.com]]>
+                <![CDATA[Register15@g.com]]>
               </value>
             </param>
             <param index="3">
@@ -433,180 +433,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-04T17:13:30 IST" name="tearDown" finished-at="2026-12-04T17:13:30 IST" duration-ms="248" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-04T19:07:02 IST" name="tearDown" finished-at="2026-12-04T19:07:02 IST" duration-ms="320" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.Validate_working_of_Account_Registration_functionality -->
-      <class name="testCases.Validate_working_of_Login_page_functionalityDDT">
-        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-04T17:09:59 IST" name="Setup" finished-at="2026-12-04T17:10:04 IST" duration-ms="5032" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[Windows]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Setup -->
-        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-04T17:10:05 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-04T17:10:30 IST" duration-ms="24417" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyLoginTest -->
-        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-04T17:10:30 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-04T17:10:52 IST" duration-ms="22483" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[test345@g.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[test@123]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyLoginTest -->
-        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-04T17:10:52 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-04T17:11:15 IST" duration-ms="23018" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[test123@g.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[test@12345]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyLoginTest -->
-        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-04T17:11:15 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-04T17:11:36 IST" duration-ms="20590" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[test345@g.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[test@12345]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyLoginTest -->
-        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-04T17:11:36 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-04T17:11:39 IST" duration-ms="3125" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[test123@g.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[test@123]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Valid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyLoginTest -->
-        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-04T17:11:39 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-04T17:11:59 IST" duration-ms="20520" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[test@123]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyLoginTest -->
-        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-04T17:11:59 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-04T17:12:20 IST" duration-ms="20486" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[test123@g.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-04T17:12:20 IST" name="tearDown" finished-at="2026-12-04T17:12:20 IST" duration-ms="269" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- testCases.Validate_working_of_Login_page_functionalityDDT -->
     </test> <!-- Testng -->
   </suite> <!-- Suite -->
 </testng-results>
