@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="10" passed="5" failed="5" skipped="0">
+<testng-results ignored="0" total="17" passed="10" failed="7" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-05T01:27:16 IST" name="Suite" finished-at="2026-12-05T01:27:39 IST" duration-ms="22960">
+  <suite started-at="2026-12-05T16:04:08 IST" name="Suite" finished-at="2026-12-05T16:06:34 IST" duration-ms="145334">
     <groups>
     </groups>
-    <test started-at="2026-12-05T01:27:16 IST" name="Testng" finished-at="2026-12-05T01:27:39 IST" duration-ms="22960">
+    <test started-at="2026-12-05T16:04:08 IST" name="Testng" finished-at="2026-12-05T16:06:34 IST" duration-ms="145334">
       <class name="testCases.Validate_working_of_Account_Registration_functionality">
-        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-05T01:27:17 IST" name="Setup" finished-at="2026-12-05T01:27:21 IST" duration-ms="4339" status="PASS">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-05T16:06:26 IST" name="Setup" finished-at="2026-12-05T16:06:28 IST" duration-ms="1967" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -23,7 +23,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Setup -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-05T01:27:26 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T01:27:30 IST" duration-ms="3259" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-05T16:06:29 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T16:06:31 IST" duration-ms="1682" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -64,7 +64,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-05T01:27:30 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T01:27:32 IST" duration-ms="2298" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-05T16:06:31 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T16:06:32 IST" duration-ms="1283" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -105,7 +105,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-05T01:27:32 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T01:27:34 IST" duration-ms="1786" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-05T16:06:32 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T16:06:33 IST" duration-ms="964" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -146,7 +146,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-05T01:27:34 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T01:27:35 IST" duration-ms="1670" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-05T16:06:33 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T16:06:34 IST" duration-ms="246" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -184,10 +184,63 @@
               </value>
             </param>
           </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[An exception occurred: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=158.0.8127.108)
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//input[@id='input-firstname'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: An exception occurred: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=158.0.8127.108)
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//input[@id='input-firstname'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59
+at org.testng.Assert.fail(Assert.java:111)
+at testCases.Validate_working_of_Account_Registration_functionality.VerifyRegistrationTest(Validate_working_of_Account_Registration_functionality.java:73)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-05T01:27:35 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T01:27:37 IST" duration-ms="1787" status="PASS">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-05T16:06:34 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T16:06:34 IST" duration-ms="9" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -225,10 +278,63 @@
               </value>
             </param>
           </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[An exception occurred: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=158.0.8127.108)
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//span[text()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: An exception occurred: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=158.0.8127.108)
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//span[text()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59
+at org.testng.Assert.fail(Assert.java:111)
+at testCases.Validate_working_of_Account_Registration_functionality.VerifyRegistrationTest(Validate_working_of_Account_Registration_functionality.java:73)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-05T01:27:37 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T01:27:39 IST" duration-ms="1871" status="FAIL">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-05T16:06:34 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T16:06:34 IST" duration-ms="6" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -270,24 +376,24 @@
             <message>
               <![CDATA[An exception occurred: no such window: target window already closed
 from unknown error: web view not found
-  (Session info: chrome=158.0.8127.91)
+  (Session info: chrome=158.0.8127.108)
 Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [61406695ab63ed27225df363345d134c, findElement {using=xpath, value=(//a[text()='Logout'])[2]}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64094}, goog:processID: 7368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64094/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 61406695ab63ed27225df363345d134c]]>
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//span[text()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59]]>
             </message>
             <full-stacktrace>
               <![CDATA[java.lang.AssertionError: An exception occurred: no such window: target window already closed
 from unknown error: web view not found
-  (Session info: chrome=158.0.8127.91)
+  (Session info: chrome=158.0.8127.108)
 Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [61406695ab63ed27225df363345d134c, findElement {using=xpath, value=(//a[text()='Logout'])[2]}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64094}, goog:processID: 7368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64094/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 61406695ab63ed27225df363345d134c
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//span[text()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59
 at org.testng.Assert.fail(Assert.java:111)
 at testCases.Validate_working_of_Account_Registration_functionality.VerifyRegistrationTest(Validate_working_of_Account_Registration_functionality.java:73)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
@@ -322,7 +428,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-05T01:27:39 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T01:27:39 IST" duration-ms="12" status="FAIL">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-05T16:06:34 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T16:06:34 IST" duration-ms="34" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -364,24 +470,24 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
             <message>
               <![CDATA[An exception occurred: no such window: target window already closed
 from unknown error: web view not found
-  (Session info: chrome=158.0.8127.91)
+  (Session info: chrome=158.0.8127.108)
 Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [61406695ab63ed27225df363345d134c, findElement {using=xpath, value=//span[text()='My Account']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64094}, goog:processID: 7368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64094/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 61406695ab63ed27225df363345d134c]]>
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//span[text()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59]]>
             </message>
             <full-stacktrace>
               <![CDATA[java.lang.AssertionError: An exception occurred: no such window: target window already closed
 from unknown error: web view not found
-  (Session info: chrome=158.0.8127.91)
+  (Session info: chrome=158.0.8127.108)
 Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [61406695ab63ed27225df363345d134c, findElement {using=xpath, value=//span[text()='My Account']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64094}, goog:processID: 7368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64094/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 61406695ab63ed27225df363345d134c
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//span[text()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59
 at org.testng.Assert.fail(Assert.java:111)
 at testCases.Validate_working_of_Account_Registration_functionality.VerifyRegistrationTest(Validate_working_of_Account_Registration_functionality.java:73)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
@@ -416,7 +522,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-05T01:27:39 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T01:27:39 IST" duration-ms="9" status="FAIL">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-05T16:06:34 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T16:06:34 IST" duration-ms="7" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -458,24 +564,24 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
             <message>
               <![CDATA[An exception occurred: no such window: target window already closed
 from unknown error: web view not found
-  (Session info: chrome=158.0.8127.91)
+  (Session info: chrome=158.0.8127.108)
 Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [61406695ab63ed27225df363345d134c, findElement {using=xpath, value=//span[text()='My Account']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64094}, goog:processID: 7368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64094/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 61406695ab63ed27225df363345d134c]]>
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//span[text()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59]]>
             </message>
             <full-stacktrace>
               <![CDATA[java.lang.AssertionError: An exception occurred: no such window: target window already closed
 from unknown error: web view not found
-  (Session info: chrome=158.0.8127.91)
+  (Session info: chrome=158.0.8127.108)
 Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [61406695ab63ed27225df363345d134c, findElement {using=xpath, value=//span[text()='My Account']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64094}, goog:processID: 7368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64094/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 61406695ab63ed27225df363345d134c
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//span[text()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59
 at org.testng.Assert.fail(Assert.java:111)
 at testCases.Validate_working_of_Account_Registration_functionality.VerifyRegistrationTest(Validate_working_of_Account_Registration_functionality.java:73)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
@@ -510,7 +616,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-05T01:27:39 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T01:27:39 IST" duration-ms="30" status="FAIL">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-05T16:06:34 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T16:06:34 IST" duration-ms="6" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -552,24 +658,24 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
             <message>
               <![CDATA[An exception occurred: no such window: target window already closed
 from unknown error: web view not found
-  (Session info: chrome=158.0.8127.91)
+  (Session info: chrome=158.0.8127.108)
 Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [61406695ab63ed27225df363345d134c, findElement {using=xpath, value=//span[text()='My Account']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64094}, goog:processID: 7368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64094/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 61406695ab63ed27225df363345d134c]]>
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//span[text()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59]]>
             </message>
             <full-stacktrace>
               <![CDATA[java.lang.AssertionError: An exception occurred: no such window: target window already closed
 from unknown error: web view not found
-  (Session info: chrome=158.0.8127.91)
+  (Session info: chrome=158.0.8127.108)
 Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [61406695ab63ed27225df363345d134c, findElement {using=xpath, value=//span[text()='My Account']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64094}, goog:processID: 7368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64094/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 61406695ab63ed27225df363345d134c
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//span[text()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59
 at org.testng.Assert.fail(Assert.java:111)
 at testCases.Validate_working_of_Account_Registration_functionality.VerifyRegistrationTest(Validate_working_of_Account_Registration_functionality.java:73)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
@@ -604,7 +710,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-05T01:27:39 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T01:27:39 IST" duration-ms="23" status="FAIL">
+        <test-method signature="VerifyRegistrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-05T16:06:34 IST" name="VerifyRegistrationTest" data-provider="RegistrationData" finished-at="2026-12-05T16:06:34 IST" duration-ms="8" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -646,24 +752,24 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
             <message>
               <![CDATA[An exception occurred: no such window: target window already closed
 from unknown error: web view not found
-  (Session info: chrome=158.0.8127.91)
+  (Session info: chrome=158.0.8127.108)
 Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [61406695ab63ed27225df363345d134c, findElement {using=xpath, value=//span[text()='My Account']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64094}, goog:processID: 7368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64094/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 61406695ab63ed27225df363345d134c]]>
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//span[text()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59]]>
             </message>
             <full-stacktrace>
               <![CDATA[java.lang.AssertionError: An exception occurred: no such window: target window already closed
 from unknown error: web view not found
-  (Session info: chrome=158.0.8127.91)
+  (Session info: chrome=158.0.8127.108)
 Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [61406695ab63ed27225df363345d134c, findElement {using=xpath, value=//span[text()='My Account']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64094}, goog:processID: 7368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64094/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 61406695ab63ed27225df363345d134c
+Command: [381c5610a48bcfe88eb08d1148fd8e59, findElement {value=//span[text()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64381}, goog:processID: 8428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64381/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 381c5610a48bcfe88eb08d1148fd8e59
 at org.testng.Assert.fail(Assert.java:111)
 at testCases.Validate_working_of_Account_Registration_functionality.VerifyRegistrationTest(Validate_working_of_Account_Registration_functionality.java:73)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
@@ -698,11 +804,180 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyRegistrationTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@31190526]" started-at="2026-12-05T01:27:39 IST" name="tearDown" finished-at="2026-12-05T01:27:39 IST" duration-ms="247" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.Validate_working_of_Account_Registration_functionality@3eb738bb]" started-at="2026-12-05T16:06:34 IST" name="tearDown" finished-at="2026-12-05T16:06:34 IST" duration-ms="180" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.Validate_working_of_Account_Registration_functionality -->
+      <class name="testCases.Validate_working_of_Login_page_functionalityDDT">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-05T16:04:09 IST" name="Setup" finished-at="2026-12-05T16:04:15 IST" duration-ms="5965" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-05T16:04:16 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-05T16:04:37 IST" duration-ms="20669" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyLoginTest -->
+        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-05T16:04:37 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-05T16:04:59 IST" duration-ms="22192" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test345@g.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test@123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyLoginTest -->
+        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-05T16:04:59 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-05T16:05:20 IST" duration-ms="20493" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test123@g.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test@12345]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyLoginTest -->
+        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-05T16:05:20 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-05T16:05:41 IST" duration-ms="21726" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test345@g.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test@12345]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyLoginTest -->
+        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-05T16:05:41 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-05T16:06:02 IST" duration-ms="20458" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test@123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyLoginTest -->
+        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-05T16:06:02 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-05T16:06:24 IST" duration-ms="21802" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test123@g.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyLoginTest -->
+        <test-method signature="VerifyLoginTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-05T16:06:24 IST" name="VerifyLoginTest" data-provider="LoginData" finished-at="2026-12-05T16:06:26 IST" duration-ms="2179" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test123@g.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test@123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.Validate_working_of_Login_page_functionalityDDT@6743e411]" started-at="2026-12-05T16:06:26 IST" name="tearDown" finished-at="2026-12-05T16:06:26 IST" duration-ms="291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.Validate_working_of_Login_page_functionalityDDT -->
     </test> <!-- Testng -->
   </suite> <!-- Suite -->
 </testng-results>

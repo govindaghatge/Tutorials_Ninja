@@ -34,3 +34,65 @@
 2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
 2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
 2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
+2026-12-05 16:04:16 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
+2026-12-05 16:04:16 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
+2026-12-05 16:04:16 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
+2026-12-05 16:04:37 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
+2026-12-05 16:04:37 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
+2026-12-05 16:04:37 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
+2026-12-05 16:04:37 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
+2026-12-05 16:04:59 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
+2026-12-05 16:04:59 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
+2026-12-05 16:04:59 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
+2026-12-05 16:04:59 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
+2026-12-05 16:05:20 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
+2026-12-05 16:05:20 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
+2026-12-05 16:05:20 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
+2026-12-05 16:05:20 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
+2026-12-05 16:05:41 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
+2026-12-05 16:05:41 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
+2026-12-05 16:05:41 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
+2026-12-05 16:05:41 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
+2026-12-05 16:06:02 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
+2026-12-05 16:06:02 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
+2026-12-05 16:06:02 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
+2026-12-05 16:06:02 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
+2026-12-05 16:06:24 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
+2026-12-05 16:06:24 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
+2026-12-05 16:06:24 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
+2026-12-05 16:06:24 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
+2026-12-05 16:06:26 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
+2026-12-05 16:06:29 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
+2026-12-05 16:06:29 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
+2026-12-05 16:06:29 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
+2026-12-05 16:06:31 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
+2026-12-05 16:06:31 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
+2026-12-05 16:06:31 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
+2026-12-05 16:06:31 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
+2026-12-05 16:06:32 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
+2026-12-05 16:06:32 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
+2026-12-05 16:06:32 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
+2026-12-05 16:06:32 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
+2026-12-05 16:06:33 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
+2026-12-05 16:06:33 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
+2026-12-05 16:06:33 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
+2026-12-05 16:06:33 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
+2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
