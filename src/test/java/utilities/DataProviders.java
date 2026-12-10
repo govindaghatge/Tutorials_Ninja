@@ -8,7 +8,7 @@ public class DataProviders {
 
 	//DataProvider 1
 	
-	@DataProvider(name="LoginData")
+	@DataProvider(name="LoginData" )
 	public String [][] getData() throws IOException
 	{
 		String path=".\\testData\\Tutorials_Ninja_DataDrivenTesting_File.xlsx";//taking xl file from testData

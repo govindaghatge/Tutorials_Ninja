@@ -20,6 +20,9 @@ public class HomePage extends PageBase
       @FindBy(xpath="//a[text()='Register']")
       WebElement ClkRegister;
       
+      @FindBy(xpath="//div[@id='search']")
+      WebElement SearchPresence;
+      
       public void ClickMyAccount()
       {
     	  ClkMyAccount.click();
@@ -34,5 +37,19 @@ public class HomePage extends PageBase
       {
     	  ClkLogin.click();
       }
+      
+      {
+      }
+      public boolean SearchBar()
+	  {
+		   try
+		   {
+		     return SearchPresence.isDisplayed();
+		   }
+		   catch(Exception e)
+		   {
+			 return false;   
+		   }
+	  }
       
 }

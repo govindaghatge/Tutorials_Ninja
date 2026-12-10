@@ -1,98 +1,166 @@
-2026-12-05 01:27:26 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 01:27:26 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 01:27:27 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
-2026-12-05 01:27:30 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 01:27:30 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 01:27:30 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 01:27:30 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
-2026-12-05 01:27:32 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 01:27:32 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 01:27:32 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 01:27:32 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
-2026-12-05 01:27:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 01:27:34 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 01:27:34 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 01:27:34 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
-2026-12-05 01:27:35 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 01:27:35 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 01:27:35 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 01:27:35 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
-2026-12-05 01:27:37 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 01:27:37 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 01:27:37 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 01:27:37 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
-2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 01:27:39 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 16:04:16 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
-2026-12-05 16:04:16 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
-2026-12-05 16:04:16 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
-2026-12-05 16:04:37 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
-2026-12-05 16:04:37 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
-2026-12-05 16:04:37 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
-2026-12-05 16:04:37 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
-2026-12-05 16:04:59 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
-2026-12-05 16:04:59 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
-2026-12-05 16:04:59 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
-2026-12-05 16:04:59 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
-2026-12-05 16:05:20 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
-2026-12-05 16:05:20 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
-2026-12-05 16:05:20 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
-2026-12-05 16:05:20 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
-2026-12-05 16:05:41 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
-2026-12-05 16:05:41 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
-2026-12-05 16:05:41 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
-2026-12-05 16:05:41 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
-2026-12-05 16:06:02 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
-2026-12-05 16:06:02 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
-2026-12-05 16:06:02 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
-2026-12-05 16:06:02 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
-2026-12-05 16:06:24 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
-2026-12-05 16:06:24 INFO  Validate_working_of_Login_page_functionalityDDT:18 - ** Test Started **
-2026-12-05 16:06:24 INFO  Validate_working_of_Login_page_functionalityDDT:22 - ** Clicking My Account **
-2026-12-05 16:06:24 INFO  Validate_working_of_Login_page_functionalityDDT:25 - ** Clicking Login **
-2026-12-05 16:06:26 INFO  Validate_working_of_Login_page_functionalityDDT:71 - ** Finished Login Test **
-2026-12-05 16:06:29 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 16:06:29 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 16:06:29 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
-2026-12-05 16:06:31 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 16:06:31 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 16:06:31 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 16:06:31 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
-2026-12-05 16:06:32 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 16:06:32 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 16:06:32 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 16:06:32 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
-2026-12-05 16:06:33 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 16:06:33 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 16:06:33 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 16:06:33 INFO  Validate_working_of_Account_Registration_functionality:25 - ** Clicking Register **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:18 - ** Test Started **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:22 - ** Clicking My Account **
-2026-12-05 16:06:34 INFO  Validate_working_of_Account_Registration_functionality:78 - ** Finished Login Test **
+2026-12-10 00:28:59 INFO  Validate_working_of_Search_functionality:19 - ** Test Started **
+2026-12-10 00:28:59 INFO  Validate_working_of_Search_functionality:41 - ** Finished SearchBoxVisibility Test **
+2026-12-10 00:29:01 INFO  Validate_working_of_Search_functionality:51 - ** Test Started **
+2026-12-10 00:29:01 INFO  Validate_working_of_Search_functionality:55 - ** Clicking My Account **
+2026-12-10 00:29:01 INFO  Validate_working_of_Search_functionality:58 - ** Clicking Login **
+2026-12-10 00:29:05 INFO  Validate_working_of_Search_functionality:88 - ** Finished SearchBoxVisibility Test **
+2026-12-10 00:29:07 INFO  Validate_working_of_Search_functionality:98 - ** Test Started **
+2026-12-10 00:29:07 INFO  Validate_working_of_Search_functionality:102 - ** Clicking My Account **
+2026-12-10 00:29:07 INFO  Validate_working_of_Search_functionality:105 - ** Clicking Login **
+2026-12-10 00:29:10 INFO  Validate_working_of_Search_functionality:140 - ** Finished blank input search Test **
+2026-12-10 00:29:12 INFO  Validate_working_of_Search_functionality:150 - ** Test Started **
+2026-12-10 00:29:12 INFO  Validate_working_of_Search_functionality:154 - ** Clicking My Account **
+2026-12-10 00:29:12 INFO  Validate_working_of_Search_functionality:157 - ** Clicking Login **
+2026-12-10 00:29:35 INFO  Validate_working_of_Search_functionality:192 - ** Finished product_name search Test **
+2026-12-10 00:29:35 INFO  Validate_working_of_Search_functionality:202 - ** Test Started **
+2026-12-10 00:29:35 INFO  Validate_working_of_Search_functionality:206 - ** Clicking My Account **
+2026-12-10 00:29:35 INFO  Validate_working_of_Search_functionality:209 - ** Clicking Login **
+2026-12-10 00:29:55 INFO  Validate_working_of_Search_functionality:244 - ** Finished product_name search Test **
+2026-12-10 00:29:55 INFO  Validate_working_of_Search_functionality:254 - ** Test Started **
+2026-12-10 00:29:55 INFO  Validate_working_of_Search_functionality:258 - ** Clicking My Account **
+2026-12-10 00:29:55 INFO  Validate_working_of_Search_functionality:261 - ** Clicking Login **
+2026-12-10 00:30:15 INFO  Validate_working_of_Search_functionality:296 - ** Finished product_name search Test **
+2026-12-10 00:30:15 INFO  Validate_working_of_Search_functionality:306 - ** Test Started **
+2026-12-10 00:30:15 INFO  Validate_working_of_Search_functionality:310 - ** Clicking My Account **
+2026-12-10 00:30:16 INFO  Validate_working_of_Search_functionality:313 - ** Clicking Login **
+2026-12-10 00:30:36 INFO  Validate_working_of_Search_functionality:348 - ** Finished product_name search Test **
+2026-12-10 00:31:50 INFO  Validate_working_of_Search_functionality:19 - ** Test Started **
+2026-12-10 00:31:50 INFO  Validate_working_of_Search_functionality:41 - ** Finished SearchBoxVisibility Test **
+2026-12-10 00:31:52 INFO  Validate_working_of_Search_functionality:51 - ** Test Started **
+2026-12-10 00:31:52 INFO  Validate_working_of_Search_functionality:55 - ** Clicking My Account **
+2026-12-10 00:31:52 INFO  Validate_working_of_Search_functionality:58 - ** Clicking Login **
+2026-12-10 00:31:55 INFO  Validate_working_of_Search_functionality:88 - ** Finished SearchBoxVisibility Test **
+2026-12-10 00:31:57 INFO  Validate_working_of_Search_functionality:98 - ** Test Started **
+2026-12-10 00:31:57 INFO  Validate_working_of_Search_functionality:102 - ** Clicking My Account **
+2026-12-10 00:31:57 INFO  Validate_working_of_Search_functionality:105 - ** Clicking Login **
+2026-12-10 00:32:00 INFO  Validate_working_of_Search_functionality:140 - ** Finished blank input search Test **
+2026-12-10 00:32:02 INFO  Validate_working_of_Search_functionality:150 - ** Test Started **
+2026-12-10 00:32:02 INFO  Validate_working_of_Search_functionality:154 - ** Clicking My Account **
+2026-12-10 00:32:02 INFO  Validate_working_of_Search_functionality:157 - ** Clicking Login **
+2026-12-10 00:32:25 INFO  Validate_working_of_Search_functionality:192 - ** Finished product_name search Test **
+2026-12-10 00:32:25 INFO  Validate_working_of_Search_functionality:202 - ** Test Started **
+2026-12-10 00:32:25 INFO  Validate_working_of_Search_functionality:206 - ** Clicking My Account **
+2026-12-10 00:32:25 INFO  Validate_working_of_Search_functionality:209 - ** Clicking Login **
+2026-12-10 00:32:45 INFO  Validate_working_of_Search_functionality:244 - ** Finished product_name search Test **
+2026-12-10 00:32:45 INFO  Validate_working_of_Search_functionality:254 - ** Test Started **
+2026-12-10 00:32:45 INFO  Validate_working_of_Search_functionality:258 - ** Clicking My Account **
+2026-12-10 00:32:45 INFO  Validate_working_of_Search_functionality:261 - ** Clicking Login **
+2026-12-10 00:33:05 INFO  Validate_working_of_Search_functionality:296 - ** Finished product_name search Test **
+2026-12-10 00:33:05 INFO  Validate_working_of_Search_functionality:306 - ** Test Started **
+2026-12-10 00:33:05 INFO  Validate_working_of_Search_functionality:310 - ** Clicking My Account **
+2026-12-10 00:33:05 INFO  Validate_working_of_Search_functionality:313 - ** Clicking Login **
+2026-12-10 00:33:25 INFO  Validate_working_of_Search_functionality:348 - ** Finished product_name search Test **
+2026-12-10 00:35:25 INFO  Validate_working_of_Search_functionality:19 - ** Test Started **
+2026-12-10 00:35:25 INFO  Validate_working_of_Search_functionality:41 - ** Finished SearchBoxVisibility Test **
+2026-12-10 00:35:27 INFO  Validate_working_of_Search_functionality:51 - ** Test Started **
+2026-12-10 00:35:27 INFO  Validate_working_of_Search_functionality:55 - ** Clicking My Account **
+2026-12-10 00:35:27 INFO  Validate_working_of_Search_functionality:58 - ** Clicking Login **
+2026-12-10 00:35:31 INFO  Validate_working_of_Search_functionality:88 - ** Finished SearchBoxVisibility Test **
+2026-12-10 00:35:33 INFO  Validate_working_of_Search_functionality:98 - ** Test Started **
+2026-12-10 00:35:33 INFO  Validate_working_of_Search_functionality:102 - ** Clicking My Account **
+2026-12-10 00:35:34 INFO  Validate_working_of_Search_functionality:105 - ** Clicking Login **
+2026-12-10 00:35:38 INFO  Validate_working_of_Search_functionality:140 - ** Finished blank input search Test **
+2026-12-10 00:35:40 INFO  Validate_working_of_Search_functionality:150 - ** Test Started **
+2026-12-10 00:35:40 INFO  Validate_working_of_Search_functionality:154 - ** Clicking My Account **
+2026-12-10 00:35:40 INFO  Validate_working_of_Search_functionality:157 - ** Clicking Login **
+2026-12-10 00:36:03 INFO  Validate_working_of_Search_functionality:192 - ** Finished product_name search Test **
+2026-12-10 00:36:03 INFO  Validate_working_of_Search_functionality:202 - ** Test Started **
+2026-12-10 00:36:03 INFO  Validate_working_of_Search_functionality:206 - ** Clicking My Account **
+2026-12-10 00:36:03 INFO  Validate_working_of_Search_functionality:209 - ** Clicking Login **
+2026-12-10 00:36:23 INFO  Validate_working_of_Search_functionality:244 - ** Finished product_name search Test **
+2026-12-10 00:36:23 INFO  Validate_working_of_Search_functionality:254 - ** Test Started **
+2026-12-10 00:36:23 INFO  Validate_working_of_Search_functionality:258 - ** Clicking My Account **
+2026-12-10 00:36:23 INFO  Validate_working_of_Search_functionality:261 - ** Clicking Login **
+2026-12-10 00:36:43 INFO  Validate_working_of_Search_functionality:296 - ** Finished product_name search Test **
+2026-12-10 00:36:43 INFO  Validate_working_of_Search_functionality:306 - ** Test Started **
+2026-12-10 00:36:43 INFO  Validate_working_of_Search_functionality:310 - ** Clicking My Account **
+2026-12-10 00:36:44 INFO  Validate_working_of_Search_functionality:313 - ** Clicking Login **
+2026-12-10 00:37:04 INFO  Validate_working_of_Search_functionality:348 - ** Finished product_name search Test **
+2026-12-10 01:44:00 INFO  Validate_working_of_Search_functionality:19 - ** Test Started **
+2026-12-10 01:44:00 INFO  Validate_working_of_Search_functionality:41 - ** Finished SearchBoxVisibility Test **
+2026-12-10 01:44:02 INFO  Validate_working_of_Search_functionality:51 - ** Test Started **
+2026-12-10 01:44:02 INFO  Validate_working_of_Search_functionality:55 - ** Clicking My Account **
+2026-12-10 01:44:02 INFO  Validate_working_of_Search_functionality:58 - ** Clicking Login **
+2026-12-10 01:44:06 INFO  Validate_working_of_Search_functionality:88 - ** Finished SearchBoxVisibility Test **
+2026-12-10 01:44:08 INFO  Validate_working_of_Search_functionality:98 - ** Test Started **
+2026-12-10 01:44:08 INFO  Validate_working_of_Search_functionality:102 - ** Clicking My Account **
+2026-12-10 01:44:08 INFO  Validate_working_of_Search_functionality:105 - ** Clicking Login **
+2026-12-10 01:44:12 INFO  Validate_working_of_Search_functionality:140 - ** Finished blank input search Test **
+2026-12-10 01:44:14 INFO  Validate_working_of_Search_functionality:150 - ** Test Started **
+2026-12-10 01:44:14 INFO  Validate_working_of_Search_functionality:154 - ** Clicking My Account **
+2026-12-10 01:44:14 INFO  Validate_working_of_Search_functionality:157 - ** Clicking Login **
+2026-12-10 01:44:38 INFO  Validate_working_of_Search_functionality:192 - ** Finished product_name search Test **
+2026-12-10 01:44:38 INFO  Validate_working_of_Search_functionality:202 - ** Test Started **
+2026-12-10 01:44:38 INFO  Validate_working_of_Search_functionality:206 - ** Clicking My Account **
+2026-12-10 01:44:38 INFO  Validate_working_of_Search_functionality:209 - ** Clicking Login **
+2026-12-10 01:44:58 INFO  Validate_working_of_Search_functionality:244 - ** Finished product_name search Test **
+2026-12-10 01:44:58 INFO  Validate_working_of_Search_functionality:254 - ** Test Started **
+2026-12-10 01:44:58 INFO  Validate_working_of_Search_functionality:258 - ** Clicking My Account **
+2026-12-10 01:44:58 INFO  Validate_working_of_Search_functionality:261 - ** Clicking Login **
+2026-12-10 01:45:18 INFO  Validate_working_of_Search_functionality:296 - ** Finished product_name search Test **
+2026-12-10 14:58:28 INFO  Validate_working_of_Search_functionality:19 - ** Test Started **
+2026-12-10 14:58:28 INFO  Validate_working_of_Search_functionality:41 - ** Finished SearchBoxVisibility Test **
+2026-12-10 14:58:30 INFO  Validate_working_of_Search_functionality:51 - ** Test Started **
+2026-12-10 14:58:30 INFO  Validate_working_of_Search_functionality:55 - ** Clicking My Account **
+2026-12-10 14:58:30 INFO  Validate_working_of_Search_functionality:58 - ** Clicking Login **
+2026-12-10 14:58:33 INFO  Validate_working_of_Search_functionality:88 - ** Finished SearchBoxVisibility Test **
+2026-12-10 14:58:35 INFO  Validate_working_of_Search_functionality:98 - ** Test Started **
+2026-12-10 14:58:35 INFO  Validate_working_of_Search_functionality:102 - ** Clicking My Account **
+2026-12-10 14:58:35 INFO  Validate_working_of_Search_functionality:105 - ** Clicking Login **
+2026-12-10 14:58:39 INFO  Validate_working_of_Search_functionality:140 - ** Finished blank input search Test **
+2026-12-10 14:58:41 INFO  Validate_working_of_Search_functionality:150 - ** Test Started **
+2026-12-10 14:58:41 INFO  Validate_working_of_Search_functionality:154 - ** Clicking My Account **
+2026-12-10 14:58:41 INFO  Validate_working_of_Search_functionality:157 - ** Clicking Login **
+2026-12-10 14:59:04 INFO  Validate_working_of_Search_functionality:192 - ** Finished product_name search Test **
+2026-12-10 14:59:04 INFO  Validate_working_of_Search_functionality:202 - ** Test Started **
+2026-12-10 14:59:04 INFO  Validate_working_of_Search_functionality:206 - ** Clicking My Account **
+2026-12-10 14:59:04 INFO  Validate_working_of_Search_functionality:209 - ** Clicking Login **
+2026-12-10 14:59:24 INFO  Validate_working_of_Search_functionality:244 - ** Finished product_name search Test **
+2026-12-10 14:59:24 INFO  Validate_working_of_Search_functionality:254 - ** Test Started **
+2026-12-10 14:59:24 INFO  Validate_working_of_Search_functionality:258 - ** Clicking My Account **
+2026-12-10 14:59:24 INFO  Validate_working_of_Search_functionality:261 - ** Clicking Login **
+2026-12-10 14:59:44 INFO  Validate_working_of_Search_functionality:296 - ** Finished product_name search Test **
+2026-12-10 15:04:58 INFO  Validate_working_of_Search_functionality:19 - ** Test Started **
+2026-12-10 15:04:58 INFO  Validate_working_of_Search_functionality:41 - ** Finished SearchBoxVisibility Test **
+2026-12-10 15:05:00 INFO  Validate_working_of_Search_functionality:51 - ** Test Started **
+2026-12-10 15:05:00 INFO  Validate_working_of_Search_functionality:55 - ** Clicking My Account **
+2026-12-10 15:05:00 INFO  Validate_working_of_Search_functionality:58 - ** Clicking Login **
+2026-12-10 15:05:07 INFO  Validate_working_of_Search_functionality:88 - ** Finished SearchBoxVisibility Test **
+2026-12-10 15:05:09 INFO  Validate_working_of_Search_functionality:98 - ** Test Started **
+2026-12-10 15:05:09 INFO  Validate_working_of_Search_functionality:102 - ** Clicking My Account **
+2026-12-10 15:05:09 INFO  Validate_working_of_Search_functionality:105 - ** Clicking Login **
+2026-12-10 15:05:16 INFO  Validate_working_of_Search_functionality:140 - ** Finished blank input search Test **
+2026-12-10 15:05:18 INFO  Validate_working_of_Search_functionality:150 - ** Test Started **
+2026-12-10 15:05:18 INFO  Validate_working_of_Search_functionality:154 - ** Clicking My Account **
+2026-12-10 15:05:18 INFO  Validate_working_of_Search_functionality:157 - ** Clicking Login **
+2026-12-10 15:05:42 INFO  Validate_working_of_Search_functionality:192 - ** Finished product_name search Test **
+2026-12-10 15:05:42 INFO  Validate_working_of_Search_functionality:202 - ** Test Started **
+2026-12-10 15:05:42 INFO  Validate_working_of_Search_functionality:206 - ** Clicking My Account **
+2026-12-10 15:05:42 INFO  Validate_working_of_Search_functionality:209 - ** Clicking Login **
+2026-12-10 15:06:02 INFO  Validate_working_of_Search_functionality:244 - ** Finished product_name search Test **
+2026-12-10 15:06:02 INFO  Validate_working_of_Search_functionality:254 - ** Test Started **
+2026-12-10 15:06:02 INFO  Validate_working_of_Search_functionality:258 - ** Clicking My Account **
+2026-12-10 15:06:02 INFO  Validate_working_of_Search_functionality:261 - ** Clicking Login **
+2026-12-10 15:06:22 INFO  Validate_working_of_Search_functionality:296 - ** Finished product_name search Test **
+2026-12-10 15:15:16 INFO  Validate_working_of_Search_functionality:19 - ** Test Started **
+2026-12-10 15:15:16 INFO  Validate_working_of_Search_functionality:41 - ** Finished SearchBoxVisibility Test **
+2026-12-10 15:15:18 INFO  Validate_working_of_Search_functionality:51 - ** Test Started **
+2026-12-10 15:15:18 INFO  Validate_working_of_Search_functionality:55 - ** Clicking My Account **
+2026-12-10 15:15:18 INFO  Validate_working_of_Search_functionality:58 - ** Clicking Login **
+2026-12-10 15:15:23 INFO  Validate_working_of_Search_functionality:88 - ** Finished SearchBoxVisibility Test **
+2026-12-10 15:15:25 INFO  Validate_working_of_Search_functionality:98 - ** Test Started **
+2026-12-10 15:15:25 INFO  Validate_working_of_Search_functionality:102 - ** Clicking My Account **
+2026-12-10 15:15:25 INFO  Validate_working_of_Search_functionality:105 - ** Clicking Login **
+2026-12-10 15:15:30 INFO  Validate_working_of_Search_functionality:140 - ** Finished blank input search Test **
+2026-12-10 15:15:32 INFO  Validate_working_of_Search_functionality:150 - ** Test Started **
+2026-12-10 15:15:32 INFO  Validate_working_of_Search_functionality:154 - ** Clicking My Account **
+2026-12-10 15:15:32 INFO  Validate_working_of_Search_functionality:157 - ** Clicking Login **
+2026-12-10 15:15:37 INFO  Validate_working_of_Search_functionality:192 - ** Finished product_name search Test **
+2026-12-10 15:15:39 INFO  Validate_working_of_Search_functionality:202 - ** Test Started **
+2026-12-10 15:15:39 INFO  Validate_working_of_Search_functionality:206 - ** Clicking My Account **
+2026-12-10 15:15:39 INFO  Validate_working_of_Search_functionality:209 - ** Clicking Login **
+2026-12-10 15:15:43 INFO  Validate_working_of_Search_functionality:244 - ** Finished product_name search Test **
+2026-12-10 15:15:45 INFO  Validate_working_of_Search_functionality:254 - ** Test Started **
+2026-12-10 15:15:45 INFO  Validate_working_of_Search_functionality:258 - ** Clicking My Account **
+2026-12-10 15:15:45 INFO  Validate_working_of_Search_functionality:261 - ** Clicking Login **
+2026-12-10 15:15:48 INFO  Validate_working_of_Search_functionality:296 - ** Finished product_name search Test **

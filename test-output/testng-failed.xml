@@ -8,13 +8,15 @@
     <parameter name="os" value="Windows"/>
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="testCases.Validate_working_of_Account_Registration_functionality">
+      <class name="testCases.Validate_working_of_Search_functionality">
         <methods>
-          <include name="VerifyRegistrationTest" invocation-numbers="3 4 5 6 7 8 9"/>
-          <include name="tearDown"/>
+          <include name="TC_Search_009_Search_with_lowercase_product_name"/>
+          <include name="TC_Search_008_Search_with_product_name"/>
+          <include name="TC_Search_009_Search_with_uppercase_product_name"/>
           <include name="Setup"/>
+          <include name="tearDown"/>
         </methods>
-      </class> <!-- testCases.Validate_working_of_Account_Registration_functionality -->
+      </class> <!-- testCases.Validate_working_of_Search_functionality -->
     </classes>
   </test> <!-- Testng(failed) -->
 </suite> <!-- Failed suite [Suite] -->
