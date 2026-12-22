@@ -55,6 +55,15 @@ public class ProductDescriptionPage extends PageBase
 		@FindBy(xpath="//input[@id='input-quantity']")
 		WebElement Checkprodqunatityinputbox;
 		
+		@FindBy(xpath="//button[@id='button-cart']")
+		WebElement ChkAddtoCartbtn;
+		
+		@FindBy(xpath="//button[@id='button-cart']")
+		WebElement ClkAddtoCartbtn;
+		
+		@FindBy(xpath="//div[@class='alert alert-success alert-dismissible']")
+		WebElement ConfirmProdAddedToCart;
+		
 		public boolean ConfirmDescriptionText()
 		  {
 			   try
@@ -192,4 +201,34 @@ public class ProductDescriptionPage extends PageBase
 				 return false;   
 			   }
 		  }
+		 
+		 public boolean CheckAddtoCartbtn()
+		  {
+			   try
+			   {
+			     return ChkAddtoCartbtn.isDisplayed();
+			   }
+			   catch(Exception e)
+			   {
+				 return false;   
+			   }
+		  }
+		 
+		 public void ClickAddtoCartbtn()
+		 {
+			 ClkAddtoCartbtn.click();
+		 }
+		 
+		 public String GetProdAddToCartMsg()
+		 {
+			   try
+			   {
+			     return ConfirmProdAddedToCart.getText();
+			   }
+			   catch(Exception e)
+			   {
+				 return e.getMessage();   
+			   }
+		} 
+		 
 }

@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-21T19:12:37 IST" name="Suite" finished-at="2026-12-21T19:14:13 IST" duration-ms="95772">
+  <suite started-at="2026-12-22T18:44:03 IST" name="Suite" finished-at="2026-12-22T18:44:25 IST" duration-ms="22271">
     <groups>
     </groups>
-    <test started-at="2026-12-21T19:12:37 IST" name="Testng" finished-at="2026-12-21T19:14:13 IST" duration-ms="95772">
+    <test started-at="2026-12-22T18:44:03 IST" name="Testng" finished-at="2026-12-22T18:44:25 IST" duration-ms="22271">
       <class name="testCases.Validate_working_of_Product_description_page">
-        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Product_description_page@4d1c00d0]" started-at="2026-12-21T19:12:37 IST" name="Setup" finished-at="2026-12-21T19:13:15 IST" duration-ms="37783" status="PASS">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.Validate_working_of_Product_description_page@4d1c00d0]" started-at="2026-12-22T18:44:03 IST" name="Setup" finished-at="2026-12-22T18:44:08 IST" duration-ms="5374" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -23,19 +23,19 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Setup -->
-        <test-method signature="TC_Pro_des_012_Verify_product_comparison_functionality_Present()[pri:5, instance:testCases.Validate_working_of_Product_description_page@4d1c00d0]" started-at="2026-12-21T19:13:15 IST" name="TC_Pro_des_012_Verify_product_comparison_functionality_Present" finished-at="2026-12-21T19:13:49 IST" duration-ms="34123" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC_Pro_des_012_Verify_product_comparison_functionality_Present -->
-        <test-method signature="TC_Pro_des_013_Verify_product_comparision_functionality_is_working_on_page()[pri:6, instance:testCases.Validate_working_of_Product_description_page@4d1c00d0]" started-at="2026-12-21T19:13:49 IST" name="TC_Pro_des_013_Verify_product_comparision_functionality_is_working_on_page" finished-at="2026-12-21T19:14:02 IST" duration-ms="12684" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- TC_Pro_des_013_Verify_product_comparision_functionality_is_working_on_page -->
-        <test-method signature="TC_Pro_des_014_Verify_product_qunatity_inputbox_is_present_on_page()[pri:7, instance:testCases.Validate_working_of_Product_description_page@4d1c00d0]" started-at="2026-12-21T19:14:02 IST" name="TC_Pro_des_014_Verify_product_qunatity_inputbox_is_present_on_page" finished-at="2026-12-21T19:14:12 IST" duration-ms="10458" status="PASS">
+        <test-method signature="TC_Pro_des_014_Verify_product_qunatity_inputbox_is_present_on_page()[pri:7, instance:testCases.Validate_working_of_Product_description_page@4d1c00d0]" started-at="2026-12-22T18:44:08 IST" name="TC_Pro_des_014_Verify_product_qunatity_inputbox_is_present_on_page" finished-at="2026-12-22T18:44:15 IST" duration-ms="6697" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TC_Pro_des_014_Verify_product_qunatity_inputbox_is_present_on_page -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.Validate_working_of_Product_description_page@4d1c00d0]" started-at="2026-12-21T19:14:12 IST" name="tearDown" finished-at="2026-12-21T19:14:13 IST" duration-ms="436" status="PASS">
+        <test-method signature="TC_Pro_des_016_Verify_Add_To_Cart_button_is_present_on_page()[pri:8, instance:testCases.Validate_working_of_Product_description_page@4d1c00d0]" started-at="2026-12-22T18:44:15 IST" name="TC_Pro_des_016_Verify_Add_To_Cart_button_is_present_on_page" finished-at="2026-12-22T18:44:20 IST" duration-ms="4798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Pro_des_016_Verify_Add_To_Cart_button_is_present_on_page -->
+        <test-method signature="TC_Pro_des_017_Verify_Product_Added_To_Cart()[pri:9, instance:testCases.Validate_working_of_Product_description_page@4d1c00d0]" started-at="2026-12-22T18:44:20 IST" name="TC_Pro_des_017_Verify_Product_Added_To_Cart" finished-at="2026-12-22T18:44:25 IST" duration-ms="4862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Pro_des_017_Verify_Product_Added_To_Cart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.Validate_working_of_Product_description_page@4d1c00d0]" started-at="2026-12-22T18:44:25 IST" name="tearDown" finished-at="2026-12-22T18:44:25 IST" duration-ms="319" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

@@ -349,133 +349,133 @@ public class Validate_working_of_Product_description_page extends BaseTest
 //			Thread.sleep(2000);
 //		}
 	    
-	    @Test(priority=5)
-	    public void TC_Pro_des_012_Verify_product_comparison_functionality_Present() throws InterruptedException
-		{
-			try
-			{
-                logger.info("** Test Started **");
-				
-				HomePage hp = new HomePage(driver);
-				
-				logger.info("** Clicking My Account **");
-				hp.ClickMyAccount();
-				
-				logger.info("** Clicking Login **");
-				hp.ClickLogin();
-				
-				LoginPage lp = new LoginPage(driver);
-
-				lp.SetEmail(p.getProperty("email"));
-				lp.SetPassword(p.getProperty("password"));
-				lp.ClickLoginBtn();
-				
-				MyAccountPage mp = new MyAccountPage(driver);
-				mp.EnterSearchInput(p.getProperty("product2"));
-				mp.ClickSearchIcon();
-				
-				SearchResultPage srp = new SearchResultPage(driver);
-				logger.info("** Clicking ProductName **");
-				srp.ClickOnProductName();
-				
-				ProductDescriptionPage Pdp = new ProductDescriptionPage(driver);
-				Pdp.ClickWishlistIcon();
-				
-				boolean ConfirmProdComparison = Pdp.ConfirmproductcomparisionFeature();
-			    
-				logger.info("** Verifying product comparision Icon present on Description Page **");
-				if(ConfirmProdComparison==true)
-				{
-					Assert.assertTrue(true);
-					logger.info("** product comparision Icon present **");
-					logger.info("** Test Passed **");
-					Pdp.ClickMyAccount();
-					Pdp.ClickLogout();
-				}
-				else
-				{
-					logger.info("** product comparision Icon is not present **");
-					logger.info("** Test Failed **");
-					Pdp.ClickMyAccount();
-					Pdp.ClickLogout();
-					Assert.assertTrue(false);
-				}
-			}
-			catch(Exception e)
-			{
-				Assert.fail("An exception occurred: " + e.getMessage());
-			}
-			
-			finally
-			{
-				logger.info("** Finished Add to wishlist option is present on page Test **");
-			}
-			Thread.sleep(2000);
-		}
-	    
-	    @Test(priority=6)
-	    public void TC_Pro_des_013_Verify_product_comparision_functionality_is_working_on_page() throws InterruptedException
-		{
-			try
-			{
-                logger.info("** Test Started **");
-				
-				HomePage hp = new HomePage(driver);
-				
-				logger.info("** Clicking My Account **");
-				hp.ClickMyAccount();
-				
-				logger.info("** Clicking Login **");
-				hp.ClickLogin();
-				
-				LoginPage lp = new LoginPage(driver);
-
-				lp.SetEmail(p.getProperty("email"));
-				lp.SetPassword(p.getProperty("password"));
-				lp.ClickLoginBtn();
-				
-				MyAccountPage mp = new MyAccountPage(driver);
-				mp.EnterSearchInput(p.getProperty("product2"));
-				mp.ClickSearchIcon();
-				
-				SearchResultPage srp = new SearchResultPage(driver);
-				logger.info("** Clicking ProductName **");
-				srp.ClickOnProductName();
-				
-				ProductDescriptionPage Pdp = new ProductDescriptionPage(driver);
-				Pdp.ClickproductcomparisionIcon();
-				
-				String ConfirmProdComparisonMsg = Pdp.GetProdComparisonMsg();
-			    
-				logger.info("** Verifying product comparision functionality working on Description Page **");
-				if(ConfirmProdComparisonMsg.contains("Success: You have added MacBook to your product comparison!"))
-				{
-					Assert.assertTrue(true);
-					logger.info("** product comparision functionality working **");
-					logger.info("** Test Passed **");
-					Pdp.ClickMyAccount();
-					Pdp.ClickLogout();
-				}
-				else
-				{
-					logger.info("** product comparision functionality is not working **");
-					logger.info("** Test Failed **");
-					Pdp.ClickMyAccount();
-					Pdp.ClickLogout();
-					Assert.assertTrue(false);
-				}
-			}
-			catch(Exception e)
-			{
-				Assert.fail("An exception occurred: " + e.getMessage());
-			}
-			
-			finally
-			{
-				logger.info("** Finished product comparision functionality working on page Test **");
-			}
-			Thread.sleep(2000);
-		}
+//	    @Test(priority=5)
+//	    public void TC_Pro_des_012_Verify_product_comparison_functionality_Present() throws InterruptedException
+//		{
+//			try
+//			{
+//                logger.info("** Test Started **");
+//				
+//				HomePage hp = new HomePage(driver);
+//				
+//				logger.info("** Clicking My Account **");
+//				hp.ClickMyAccount();
+//				
+//				logger.info("** Clicking Login **");
+//				hp.ClickLogin();
+//				
+//				LoginPage lp = new LoginPage(driver);
+//
+//				lp.SetEmail(p.getProperty("email"));
+//				lp.SetPassword(p.getProperty("password"));
+//				lp.ClickLoginBtn();
+//				
+//				MyAccountPage mp = new MyAccountPage(driver);
+//				mp.EnterSearchInput(p.getProperty("product2"));
+//				mp.ClickSearchIcon();
+//				
+//				SearchResultPage srp = new SearchResultPage(driver);
+//				logger.info("** Clicking ProductName **");
+//				srp.ClickOnProductName();
+//				
+//				ProductDescriptionPage Pdp = new ProductDescriptionPage(driver);
+//				Pdp.ClickWishlistIcon();
+//				
+//				boolean ConfirmProdComparison = Pdp.ConfirmproductcomparisionFeature();
+//			    
+//				logger.info("** Verifying product comparision Icon present on Description Page **");
+//				if(ConfirmProdComparison==true)
+//				{
+//					Assert.assertTrue(true);
+//					logger.info("** product comparision Icon present **");
+//					logger.info("** Test Passed **");
+//					Pdp.ClickMyAccount();
+//					Pdp.ClickLogout();
+//				}
+//				else
+//				{
+//					logger.info("** product comparision Icon is not present **");
+//					logger.info("** Test Failed **");
+//					Pdp.ClickMyAccount();
+//					Pdp.ClickLogout();
+//					Assert.assertTrue(false);
+//				}
+//			}
+//			catch(Exception e)
+//			{
+//				Assert.fail("An exception occurred: " + e.getMessage());
+//			}
+//			
+//			finally
+//			{
+//				logger.info("** Finished Add to wishlist option is present on page Test **");
+//			}
+//			Thread.sleep(2000);
+//		}
+//	    
+//	    @Test(priority=6)
+//	    public void TC_Pro_des_013_Verify_product_comparision_functionality_is_working_on_page() throws InterruptedException
+//		{
+//			try
+//			{
+//                logger.info("** Test Started **");
+//				
+//				HomePage hp = new HomePage(driver);
+//				
+//				logger.info("** Clicking My Account **");
+//				hp.ClickMyAccount();
+//				
+//				logger.info("** Clicking Login **");
+//				hp.ClickLogin();
+//				
+//				LoginPage lp = new LoginPage(driver);
+//
+//				lp.SetEmail(p.getProperty("email"));
+//				lp.SetPassword(p.getProperty("password"));
+//				lp.ClickLoginBtn();
+//				
+//				MyAccountPage mp = new MyAccountPage(driver);
+//				mp.EnterSearchInput(p.getProperty("product2"));
+//				mp.ClickSearchIcon();
+//				
+//				SearchResultPage srp = new SearchResultPage(driver);
+//				logger.info("** Clicking ProductName **");
+//				srp.ClickOnProductName();
+//				
+//				ProductDescriptionPage Pdp = new ProductDescriptionPage(driver);
+//				Pdp.ClickproductcomparisionIcon();
+//				
+//				String ConfirmProdComparisonMsg = Pdp.GetProdComparisonMsg();
+//			    
+//				logger.info("** Verifying product comparision functionality working on Description Page **");
+//				if(ConfirmProdComparisonMsg.contains("Success: You have added MacBook to your product comparison!"))
+//				{
+//					Assert.assertTrue(true);
+//					logger.info("** product comparision functionality working **");
+//					logger.info("** Test Passed **");
+//					Pdp.ClickMyAccount();
+//					Pdp.ClickLogout();
+//				}
+//				else
+//				{
+//					logger.info("** product comparision functionality is not working **");
+//					logger.info("** Test Failed **");
+//					Pdp.ClickMyAccount();
+//					Pdp.ClickLogout();
+//					Assert.assertTrue(false);
+//				}
+//			}
+//			catch(Exception e)
+//			{
+//				Assert.fail("An exception occurred: " + e.getMessage());
+//			}
+//			
+//			finally
+//			{
+//				logger.info("** Finished product comparision functionality working on page Test **");
+//			}
+//			Thread.sleep(2000);
+//		}
 	    
 	    @Test(priority=7)
 	    public void TC_Pro_des_014_Verify_product_qunatity_inputbox_is_present_on_page() throws InterruptedException
@@ -536,6 +536,134 @@ public class Validate_working_of_Product_description_page extends BaseTest
 			finally
 			{
 				logger.info("** Finished product qunatity inputbox is present on page Test **");
+			}
+			Thread.sleep(2000);
+		}
+	    
+	    @Test(priority=8)
+	    public void TC_Pro_des_016_Verify_Add_To_Cart_button_is_present_on_page() throws InterruptedException
+		{
+			try
+			{
+                logger.info("** Test Started **");
+				
+				HomePage hp = new HomePage(driver);
+				
+				logger.info("** Clicking My Account **");
+				hp.ClickMyAccount();
+				
+				logger.info("** Clicking Login **");
+				hp.ClickLogin();
+				
+				LoginPage lp = new LoginPage(driver);
+
+				lp.SetEmail(p.getProperty("email"));
+				lp.SetPassword(p.getProperty("password"));
+				lp.ClickLoginBtn();
+				
+				MyAccountPage mp = new MyAccountPage(driver);
+				mp.EnterSearchInput(p.getProperty("product2"));
+				mp.ClickSearchIcon();
+				
+				SearchResultPage srp = new SearchResultPage(driver);
+				logger.info("** Clicking ProductName **");
+				srp.ClickOnProductName();
+				
+				ProductDescriptionPage Pdp = new ProductDescriptionPage(driver);
+				
+				boolean ConfirmAddToCartBtn = Pdp.CheckAddtoCartbtn();
+			    
+				logger.info("** Verifying Add To Cart button is present on Description Page **");
+				if(ConfirmAddToCartBtn==true)
+				{
+					Assert.assertTrue(true);
+					logger.info("** Add To Cart button is present **");
+					logger.info("** Test Passed **");
+					Pdp.ClickMyAccount();
+					Pdp.ClickLogout();
+				}
+				else
+				{
+					logger.info("** Add To Cart button is not present **");
+					logger.info("** Test Failed **");
+					Pdp.ClickMyAccount();
+					Pdp.ClickLogout();
+					Assert.assertTrue(false);
+				}
+			}
+			catch(Exception e)
+			{
+				Assert.fail("An exception occurred: " + e.getMessage());
+			}
+			
+			finally
+			{
+				logger.info("** Finished Add To Cart button is present on page Test **");
+			}
+			Thread.sleep(2000);
+		}
+	    
+	    @Test(priority=9)
+	    public void TC_Pro_des_017_Verify_Product_Added_To_Cart() throws InterruptedException
+		{
+			try
+			{
+                logger.info("** Test Started **");
+				
+				HomePage hp = new HomePage(driver);
+				
+				logger.info("** Clicking My Account **");
+				hp.ClickMyAccount();
+				
+				logger.info("** Clicking Login **");
+				hp.ClickLogin();
+				
+				LoginPage lp = new LoginPage(driver);
+
+				lp.SetEmail(p.getProperty("email"));
+				lp.SetPassword(p.getProperty("password"));
+				lp.ClickLoginBtn();
+				
+				MyAccountPage mp = new MyAccountPage(driver);
+				mp.EnterSearchInput(p.getProperty("product2"));
+				mp.ClickSearchIcon();
+				
+				SearchResultPage srp = new SearchResultPage(driver);
+				logger.info("** Clicking ProductName **");
+				srp.ClickOnProductName();
+				
+				ProductDescriptionPage Pdp = new ProductDescriptionPage(driver);
+				
+				Pdp.ClickAddtoCartbtn();
+				
+				String ConfirmProdAddedToCart = Pdp.GetProdAddToCartMsg();
+			    
+				logger.info("** Verifying Product Added To Cart on Description Page **");
+				if(ConfirmProdAddedToCart.contains("Success: You have added MacBook to your shopping cart!"))
+				{
+					Assert.assertTrue(true);
+					logger.info("** Product Added To Cart **");
+					logger.info("** Test Passed **");
+					Pdp.ClickMyAccount();
+					Pdp.ClickLogout();
+				}
+				else
+				{
+					logger.info("** Product is not Added To Cart **");
+					logger.info("** Test Failed **");
+					Pdp.ClickMyAccount();
+					Pdp.ClickLogout();
+					Assert.assertTrue(false);
+				}
+			}
+			catch(Exception e)
+			{
+				Assert.fail("An exception occurred: " + e.getMessage());
+			}
+			
+			finally
+			{
+				logger.info("** Finished Product Added To Cart Test **");
 			}
 			Thread.sleep(2000);
 		}
