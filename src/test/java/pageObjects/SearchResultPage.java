@@ -23,6 +23,14 @@ public class SearchResultPage extends PageBase
 		@FindBy(xpath="//a[text()='Logout']")
 		WebElement ClkLogout;
 		
+		@FindBy(xpath="(//div[@class='caption']//h4//a)[1]")
+		WebElement ClkProductName;
+		
+		public void ClickOnProductName()
+		{
+			ClkProductName.click();
+		}
+		
 		public String ProductName()
 		{
 			try

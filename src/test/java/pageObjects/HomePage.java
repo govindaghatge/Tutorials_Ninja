@@ -1,8 +1,13 @@
 package pageObjects;
 
+import java.time.Duration;
+
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class HomePage extends PageBase
 {
@@ -25,8 +30,19 @@ public class HomePage extends PageBase
       
       public void ClickMyAccount()
       {
-    	  ClkMyAccount.click();
+          WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
+
+          By searchInput = By.xpath("//span[text()='My Account']");
+
+          WebElement element = wait.until(
+              ExpectedConditions.refreshed(
+                  ExpectedConditions.visibilityOfElementLocated(searchInput)
+              )
+          );
+
+          element.click();
       }
+
       
       public void ClickRegister()
       {
@@ -35,11 +51,19 @@ public class HomePage extends PageBase
       
       public void ClickLogin()
       {
-    	  ClkLogin.click();
+          WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
+
+          By searchInput = By.xpath("//a[text()='Login']");
+
+          WebElement element = wait.until(
+              ExpectedConditions.refreshed(
+                  ExpectedConditions.visibilityOfElementLocated(searchInput)
+              )
+          );
+
+          element.click();
       }
       
-      {
-      }
       public boolean SearchBar()
 	  {
 		   try
@@ -53,3 +77,4 @@ public class HomePage extends PageBase
 	  }
       
 }
+

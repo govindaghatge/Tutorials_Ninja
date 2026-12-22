@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>chrometest</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>3/4/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>6/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Tue Dec 08 14:56:16 IST 2026</td>
+<td>Started on:</td><td>Sat Dec 12 01:52:03 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>39 seconds (39059 ms)</td>
+<tr><td>Total time:</td><td>156 seconds (156599 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,124 +76,21 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest()'><b>VerifyLoginTest</b><br>Test class: testCases.Validate_working_of_Login_page_functionalityDDT<br>Parameters: test123@g.com, test@12345, Invalid</td>
-<td><div><pre>java.lang.AssertionError: An exception occurred: Element &lt;a href=&quot;https://tutorialsninja.com/demo/index.php?route=account/login&quot;&gt; could not be scrolled into view
-Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
-Driver info: org.openqa.selenium.firefox.FirefoxDriver
-Command: [2109d7d6-5af4-4592-8dda-03500f00795c, clickElement {id=27cf71b2-e8c5-4b1b-8973-dca2f773ef4a}]
-Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 161.0.1, moz:accessibilityChecks: false, moz:buildID: 20261130185826, moz:geckodriverVersion: 0.37.1, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 16872, moz:profile: C:\Users\asus\AppData\Local..., moz:shutdownTimeout: 73000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
-Element: [[FirefoxDriver: firefox on windows (2109d7d6-5af4-4592-8dda-03500f00795c)] -&gt; xpath: //a[text()=&apos;Login&apos;]]
-Session ID: 2109d7d6-5af4-4592-8dda-03500f00795c
-	at testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest(Validate_working_of_Login_page_functionalityDDT.java:66)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 16 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace954874744", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace954874744'><pre>java.lang.AssertionError: An exception occurred: Element &lt;a href=&quot;https://tutorialsninja.com/demo/index.php?route=account/login&quot;&gt; could not be scrolled into view
-Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
-Driver info: org.openqa.selenium.firefox.FirefoxDriver
-Command: [2109d7d6-5af4-4592-8dda-03500f00795c, clickElement {id=27cf71b2-e8c5-4b1b-8973-dca2f773ef4a}]
-Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 161.0.1, moz:accessibilityChecks: false, moz:buildID: 20261130185826, moz:geckodriverVersion: 0.37.1, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 16872, moz:profile: C:\Users\asus\AppData\Local..., moz:shutdownTimeout: 73000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
-Element: [[FirefoxDriver: firefox on windows (2109d7d6-5af4-4592-8dda-03500f00795c)] -&gt; xpath: //a[text()=&apos;Login&apos;]]
-Session ID: 2109d7d6-5af4-4592-8dda-03500f00795c
-	at org.testng.Assert.fail(Assert.java:111)
-	at testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest(Validate_working_of_Login_page_functionalityDDT.java:66)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:744)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</pre></div></td>
-<td>0</td>
-<td>testCases.Validate_working_of_Login_page_functionalityDDT@3bf7ca37</td></tr>
-<tr>
-<td title='testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest()'><b>VerifyLoginTest</b><br>Test class: testCases.Validate_working_of_Login_page_functionalityDDT<br>Parameters: test123@g.com, , Invalid</td>
-<td><div><pre>java.lang.AssertionError: An exception occurred: Error communicating with the remote browser. It may have died.
-Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
-Driver info: org.openqa.selenium.firefox.FirefoxDriver
-Command: [2109d7d6-5af4-4592-8dda-03500f00795c, findElement [using, value]]
-Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 161.0.1, moz:accessibilityChecks: false, moz:buildID: 20261130185826, moz:geckodriverVersion: 0.37.1, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 16872, moz:profile: C:\Users\asus\AppData\Local..., moz:shutdownTimeout: 73000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
-	at testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest(Validate_working_of_Login_page_functionalityDDT.java:66)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 16 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace792652982", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace792652982'><pre>java.lang.AssertionError: An exception occurred: Error communicating with the remote browser. It may have died.
-Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
-Driver info: org.openqa.selenium.firefox.FirefoxDriver
-Command: [2109d7d6-5af4-4592-8dda-03500f00795c, findElement [using, value]]
-Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 161.0.1, moz:accessibilityChecks: false, moz:buildID: 20261130185826, moz:geckodriverVersion: 0.37.1, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 16872, moz:profile: C:\Users\asus\AppData\Local..., moz:shutdownTimeout: 73000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
-	at org.testng.Assert.fail(Assert.java:111)
-	at testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest(Validate_working_of_Login_page_functionalityDDT.java:66)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:744)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</pre></div></td>
-<td>0</td>
-<td>testCases.Validate_working_of_Login_page_functionalityDDT@3bf7ca37</td></tr>
-<tr>
 <td title='testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest()'><b>VerifyLoginTest</b><br>Test class: testCases.Validate_working_of_Login_page_functionalityDDT<br>Parameters: test123@g.com, govinda@123, Valid</td>
-<td><div><pre>java.lang.AssertionError: An exception occurred: Session ID is null. Using WebDriver after calling quit()?
-Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
-Driver info: org.openqa.selenium.firefox.FirefoxDriver
-Command: [null, findElement {using=xpath, value=//span[text()=&apos;My Account&apos;]}]
-Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 161.0.1, moz:accessibilityChecks: false, moz:buildID: 20261130185826, moz:geckodriverVersion: 0.37.1, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 16872, moz:profile: C:\Users\asus\AppData\Local..., moz:shutdownTimeout: 73000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
-	at testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest(Validate_working_of_Login_page_functionalityDDT.java:66)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+<td><div><pre>java.lang.AssertionError: expected [true] but found [false]
+	at testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest(Validate_working_of_Login_page_functionalityDDT.java:46)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
 	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 16 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace469067547", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace469067547'><pre>java.lang.AssertionError: An exception occurred: Session ID is null. Using WebDriver after calling quit()?
-Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
-Driver info: org.openqa.selenium.firefox.FirefoxDriver
-Command: [null, findElement {using=xpath, value=//span[text()=&apos;My Account&apos;]}]
-Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 161.0.1, moz:accessibilityChecks: false, moz:buildID: 20261130185826, moz:geckodriverVersion: 0.37.1, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 16872, moz:profile: C:\Users\asus\AppData\Local..., moz:shutdownTimeout: 73000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace510863295", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace510863295'><pre>java.lang.AssertionError: expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
-	at testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest(Validate_working_of_Login_page_functionalityDDT.java:66)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest(Validate_working_of_Login_page_functionalityDDT.java:46)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -204,72 +101,14 @@ Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 1
 	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
 	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
 	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:744)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
 	at java.base/java.lang.Thread.run(Thread.java:1583)
 </pre></div></td>
-<td>0</td>
-<td>testCases.Validate_working_of_Login_page_functionalityDDT@3bf7ca37</td></tr>
-<tr>
-<td title='testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest()'><b>VerifyLoginTest</b><br>Test class: testCases.Validate_working_of_Login_page_functionalityDDT<br>Parameters: , , Invalid</td>
-<td><div><pre>java.lang.AssertionError: An exception occurred: stale element reference: stale element not found
-  (Session info: MicrosoftEdge=158.0.4370.61)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
-Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [dacbf9d37dce933f8cf157e378a4a753, clickElement {id=f.30DAD2A2201E18ABBD8C4D9949EB20CA.d.322E06EC159E48A050BAFDC9FC34B4CB.e.62}]
-Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 12780, ms:edgeOptions: {debuggerAddress: localhost:52318}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\asus\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52318/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[EdgeDriver: MicrosoftEdge on windows (dacbf9d37dce933f8cf157e378a4a753)] -&gt; xpath: //input[@type=&apos;submit&apos;]]
-Session ID: dacbf9d37dce933f8cf157e378a4a753
-	at testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest(Validate_working_of_Login_page_functionalityDDT.java:66)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 16 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace598414228", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace598414228'><pre>java.lang.AssertionError: An exception occurred: stale element reference: stale element not found
-  (Session info: MicrosoftEdge=158.0.4370.61)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
-Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [dacbf9d37dce933f8cf157e378a4a753, clickElement {id=f.30DAD2A2201E18ABBD8C4D9949EB20CA.d.322E06EC159E48A050BAFDC9FC34B4CB.e.62}]
-Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 12780, ms:edgeOptions: {debuggerAddress: localhost:52318}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\asus\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52318/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[EdgeDriver: MicrosoftEdge on windows (dacbf9d37dce933f8cf157e378a4a753)] -&gt; xpath: //input[@type=&apos;submit&apos;]]
-Session ID: dacbf9d37dce933f8cf157e378a4a753
-	at org.testng.Assert.fail(Assert.java:111)
-	at testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest(Validate_working_of_Login_page_functionalityDDT.java:66)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:744)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</pre></div></td>
-<td>1</td>
+<td>20</td>
 <td>testCases.Validate_working_of_Login_page_functionalityDDT@3bf7ca37</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-passed'>
@@ -283,17 +122,32 @@ Session ID: dacbf9d37dce933f8cf157e378a4a753
 <tr>
 <td title='testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest()'><b>VerifyLoginTest</b><br>Test class: testCases.Validate_working_of_Login_page_functionalityDDT<br>Parameters: test345@g.com, govinda@123, Invalid</td>
 <td></td>
-<td>3</td>
-<td>testCases.Validate_working_of_Login_page_functionalityDDT@3bf7ca37</td></tr>
-<tr>
-<td title='testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest()'><b>VerifyLoginTest</b><br>Test class: testCases.Validate_working_of_Login_page_functionalityDDT<br>Parameters: test345@g.com, test@12345, Invalid</td>
-<td></td>
-<td>23</td>
+<td>20</td>
 <td>testCases.Validate_working_of_Login_page_functionalityDDT@3bf7ca37</td></tr>
 <tr>
 <td title='testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest()'><b>VerifyLoginTest</b><br>Test class: testCases.Validate_working_of_Login_page_functionalityDDT<br>Parameters: , govinda@123, Invalid</td>
 <td></td>
-<td>3</td>
+<td>20</td>
+<td>testCases.Validate_working_of_Login_page_functionalityDDT@3bf7ca37</td></tr>
+<tr>
+<td title='testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest()'><b>VerifyLoginTest</b><br>Test class: testCases.Validate_working_of_Login_page_functionalityDDT<br>Parameters: , , Invalid</td>
+<td></td>
+<td>20</td>
+<td>testCases.Validate_working_of_Login_page_functionalityDDT@3bf7ca37</td></tr>
+<tr>
+<td title='testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest()'><b>VerifyLoginTest</b><br>Test class: testCases.Validate_working_of_Login_page_functionalityDDT<br>Parameters: test123@g.com, test@12345, Invalid</td>
+<td></td>
+<td>22</td>
+<td>testCases.Validate_working_of_Login_page_functionalityDDT@3bf7ca37</td></tr>
+<tr>
+<td title='testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest()'><b>VerifyLoginTest</b><br>Test class: testCases.Validate_working_of_Login_page_functionalityDDT<br>Parameters: test345@g.com, test@12345, Invalid</td>
+<td></td>
+<td>22</td>
+<td>testCases.Validate_working_of_Login_page_functionalityDDT@3bf7ca37</td></tr>
+<tr>
+<td title='testCases.Validate_working_of_Login_page_functionalityDDT.VerifyLoginTest()'><b>VerifyLoginTest</b><br>Test class: testCases.Validate_working_of_Login_page_functionalityDDT<br>Parameters: test123@g.com, , Invalid</td>
+<td></td>
+<td>20</td>
 <td>testCases.Validate_working_of_Login_page_functionalityDDT@3bf7ca37</td></tr>
 </table><p>
 </body>

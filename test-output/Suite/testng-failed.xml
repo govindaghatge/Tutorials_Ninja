@@ -8,15 +8,15 @@
     <parameter name="os" value="Windows"/>
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="testCases.Validate_working_of_Search_functionality">
+      <class name="testCases.Validate_working_of_Product_description_page">
         <methods>
-          <include name="TC_Search_009_Search_with_lowercase_product_name"/>
-          <include name="TC_Search_008_Search_with_product_name"/>
-          <include name="TC_Search_009_Search_with_uppercase_product_name"/>
-          <include name="Setup"/>
+          <include name="TC_Pro_des_013_Verify_product_comparision_functionality_is_working_on_page"/>
+          <include name="TC_Pro_des_012_Verify_product_comparison_functionality_Present"/>
           <include name="tearDown"/>
+          <include name="Setup"/>
+          <include name="TC_Pro_des_014_Verify_product_qunatity_inputbox_is_present_on_page"/>
         </methods>
-      </class> <!-- testCases.Validate_working_of_Search_functionality -->
+      </class> <!-- testCases.Validate_working_of_Product_description_page -->
     </classes>
   </test> <!-- Testng(failed) -->
 </suite> <!-- Failed suite [Suite] -->

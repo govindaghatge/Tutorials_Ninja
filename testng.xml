@@ -13,8 +13,9 @@
   
         <classes>
         	<!-- <class name="testCases.Validate_working_of_Login_page_functionalityDDT"/>
-        	<class name="testCases.Validate_working_of_Account_Registration_functionality"/>-->
-        	<class name="testCases.Validate_working_of_Search_functionality"/>        	
+        	<class name="testCases.Validate_working_of_Account_Registration_functionality"/>
+        	<class name="testCases.Validate_working_of_Search_functionality"/>-->
+        	<class name="testCases.Validate_working_of_Product_description_page"/>      	
         </classes>
   
   </test> <!-- Testng -->
