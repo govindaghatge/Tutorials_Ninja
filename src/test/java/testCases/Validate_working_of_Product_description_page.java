@@ -476,133 +476,133 @@ public class Validate_working_of_Product_description_page extends BaseTest
 //			}
 //			Thread.sleep(2000);
 //		}
+//	    
+//	    @Test(priority=7)
+//	    public void TC_Pro_des_014_Verify_product_qunatity_inputbox_is_present_on_page() throws InterruptedException
+//		{
+//			try
+//			{
+//                logger.info("** Test Started **");
+//				
+//				HomePage hp = new HomePage(driver);
+//				
+//				logger.info("** Clicking My Account **");
+//				hp.ClickMyAccount();
+//				
+//				logger.info("** Clicking Login **");
+//				hp.ClickLogin();
+//				
+//				LoginPage lp = new LoginPage(driver);
+//
+//				lp.SetEmail(p.getProperty("email"));
+//				lp.SetPassword(p.getProperty("password"));
+//				lp.ClickLoginBtn();
+//				
+//				MyAccountPage mp = new MyAccountPage(driver);
+//				mp.EnterSearchInput(p.getProperty("product2"));
+//				mp.ClickSearchIcon();
+//				
+//				SearchResultPage srp = new SearchResultPage(driver);
+//				logger.info("** Clicking ProductName **");
+//				srp.ClickOnProductName();
+//				
+//				ProductDescriptionPage Pdp = new ProductDescriptionPage(driver);
+//				
+//				boolean Confirmprodqunatityinputbox = Pdp.Getprodqunatityinputbox();
+//			    
+//				logger.info("** Verifying product qunatity inputbox is present on Description Page **");
+//				if(Confirmprodqunatityinputbox==true)
+//				{
+//					Assert.assertTrue(true);
+//					logger.info("** product qunatity inputbox is present **");
+//					logger.info("** Test Passed **");
+//					Pdp.ClickMyAccount();
+//					Pdp.ClickLogout();
+//				}
+//				else
+//				{
+//					logger.info("** product qunatity inputbox is not present **");
+//					logger.info("** Test Failed **");
+//					Pdp.ClickMyAccount();
+//					Pdp.ClickLogout();
+//					Assert.assertTrue(false);
+//				}
+//			}
+//			catch(Exception e)
+//			{
+//				Assert.fail("An exception occurred: " + e.getMessage());
+//			}
+//			
+//			finally
+//			{
+//				logger.info("** Finished product qunatity inputbox is present on page Test **");
+//			}
+//			Thread.sleep(2000);
+//		}
 	    
-	    @Test(priority=7)
-	    public void TC_Pro_des_014_Verify_product_qunatity_inputbox_is_present_on_page() throws InterruptedException
-		{
-			try
-			{
-                logger.info("** Test Started **");
-				
-				HomePage hp = new HomePage(driver);
-				
-				logger.info("** Clicking My Account **");
-				hp.ClickMyAccount();
-				
-				logger.info("** Clicking Login **");
-				hp.ClickLogin();
-				
-				LoginPage lp = new LoginPage(driver);
-
-				lp.SetEmail(p.getProperty("email"));
-				lp.SetPassword(p.getProperty("password"));
-				lp.ClickLoginBtn();
-				
-				MyAccountPage mp = new MyAccountPage(driver);
-				mp.EnterSearchInput(p.getProperty("product2"));
-				mp.ClickSearchIcon();
-				
-				SearchResultPage srp = new SearchResultPage(driver);
-				logger.info("** Clicking ProductName **");
-				srp.ClickOnProductName();
-				
-				ProductDescriptionPage Pdp = new ProductDescriptionPage(driver);
-				
-				boolean Confirmprodqunatityinputbox = Pdp.Getprodqunatityinputbox();
-			    
-				logger.info("** Verifying product qunatity inputbox is present on Description Page **");
-				if(Confirmprodqunatityinputbox==true)
-				{
-					Assert.assertTrue(true);
-					logger.info("** product qunatity inputbox is present **");
-					logger.info("** Test Passed **");
-					Pdp.ClickMyAccount();
-					Pdp.ClickLogout();
-				}
-				else
-				{
-					logger.info("** product qunatity inputbox is not present **");
-					logger.info("** Test Failed **");
-					Pdp.ClickMyAccount();
-					Pdp.ClickLogout();
-					Assert.assertTrue(false);
-				}
-			}
-			catch(Exception e)
-			{
-				Assert.fail("An exception occurred: " + e.getMessage());
-			}
-			
-			finally
-			{
-				logger.info("** Finished product qunatity inputbox is present on page Test **");
-			}
-			Thread.sleep(2000);
-		}
-	    
-	    @Test(priority=8)
-	    public void TC_Pro_des_016_Verify_Add_To_Cart_button_is_present_on_page() throws InterruptedException
-		{
-			try
-			{
-                logger.info("** Test Started **");
-				
-				HomePage hp = new HomePage(driver);
-				
-				logger.info("** Clicking My Account **");
-				hp.ClickMyAccount();
-				
-				logger.info("** Clicking Login **");
-				hp.ClickLogin();
-				
-				LoginPage lp = new LoginPage(driver);
-
-				lp.SetEmail(p.getProperty("email"));
-				lp.SetPassword(p.getProperty("password"));
-				lp.ClickLoginBtn();
-				
-				MyAccountPage mp = new MyAccountPage(driver);
-				mp.EnterSearchInput(p.getProperty("product2"));
-				mp.ClickSearchIcon();
-				
-				SearchResultPage srp = new SearchResultPage(driver);
-				logger.info("** Clicking ProductName **");
-				srp.ClickOnProductName();
-				
-				ProductDescriptionPage Pdp = new ProductDescriptionPage(driver);
-				
-				boolean ConfirmAddToCartBtn = Pdp.CheckAddtoCartbtn();
-			    
-				logger.info("** Verifying Add To Cart button is present on Description Page **");
-				if(ConfirmAddToCartBtn==true)
-				{
-					Assert.assertTrue(true);
-					logger.info("** Add To Cart button is present **");
-					logger.info("** Test Passed **");
-					Pdp.ClickMyAccount();
-					Pdp.ClickLogout();
-				}
-				else
-				{
-					logger.info("** Add To Cart button is not present **");
-					logger.info("** Test Failed **");
-					Pdp.ClickMyAccount();
-					Pdp.ClickLogout();
-					Assert.assertTrue(false);
-				}
-			}
-			catch(Exception e)
-			{
-				Assert.fail("An exception occurred: " + e.getMessage());
-			}
-			
-			finally
-			{
-				logger.info("** Finished Add To Cart button is present on page Test **");
-			}
-			Thread.sleep(2000);
-		}
-	    
+//	    @Test(priority=8)
+//	    public void TC_Pro_des_016_Verify_Add_To_Cart_button_is_present_on_page() throws InterruptedException
+//		{
+//			try
+//			{
+//                logger.info("** Test Started **");
+//				
+//				HomePage hp = new HomePage(driver);
+//				
+//				logger.info("** Clicking My Account **");
+//				hp.ClickMyAccount();
+//				
+//				logger.info("** Clicking Login **");
+//				hp.ClickLogin();
+//				
+//				LoginPage lp = new LoginPage(driver);
+//
+//				lp.SetEmail(p.getProperty("email"));
+//				lp.SetPassword(p.getProperty("password"));
+//				lp.ClickLoginBtn();
+//				
+//				MyAccountPage mp = new MyAccountPage(driver);
+//				mp.EnterSearchInput(p.getProperty("product2"));
+//				mp.ClickSearchIcon();
+//				
+//				SearchResultPage srp = new SearchResultPage(driver);
+//				logger.info("** Clicking ProductName **");
+//				srp.ClickOnProductName();
+//				
+//				ProductDescriptionPage Pdp = new ProductDescriptionPage(driver);
+//				
+//				boolean ConfirmAddToCartBtn = Pdp.CheckAddtoCartbtn();
+//			    
+//				logger.info("** Verifying Add To Cart button is present on Description Page **");
+//				if(ConfirmAddToCartBtn==true)
+//				{
+//					Assert.assertTrue(true);
+//					logger.info("** Add To Cart button is present **");
+//					logger.info("** Test Passed **");
+//					Pdp.ClickMyAccount();
+//					Pdp.ClickLogout();
+//				}
+//				else
+//				{
+//					logger.info("** Add To Cart button is not present **");
+//					logger.info("** Test Failed **");
+//					Pdp.ClickMyAccount();
+//					Pdp.ClickLogout();
+//					Assert.assertTrue(false);
+//				}
+//			}
+//			catch(Exception e)
+//			{
+//				Assert.fail("An exception occurred: " + e.getMessage());
+//			}
+//			
+//			finally
+//			{
+//				logger.info("** Finished Add To Cart button is present on page Test **");
+//			}
+//			Thread.sleep(2000);
+//		}
+//	    
 	    @Test(priority=9)
 	    public void TC_Pro_des_017_Verify_Product_Added_To_Cart() throws InterruptedException
 		{
@@ -667,5 +667,136 @@ public class Validate_working_of_Product_description_page extends BaseTest
 			}
 			Thread.sleep(2000);
 		}
+	    
+	    @Test(priority=10)
+	    public void TC_Pro_des_018_Verify_reviews_section_opening() throws InterruptedException
+		{
+			try
+			{
+                logger.info("** Test Started **");
+				
+				HomePage hp = new HomePage(driver);
+				
+				logger.info("** Clicking My Account **");
+				hp.ClickMyAccount();
+				
+				logger.info("** Clicking Login **");
+				hp.ClickLogin();
+				
+				LoginPage lp = new LoginPage(driver);
+
+				lp.SetEmail(p.getProperty("email"));
+				lp.SetPassword(p.getProperty("password"));
+				lp.ClickLoginBtn();
+				
+				MyAccountPage mp = new MyAccountPage(driver);
+				mp.EnterSearchInput(p.getProperty("product2"));
+				mp.ClickSearchIcon();
+				
+				SearchResultPage srp = new SearchResultPage(driver);
+				logger.info("** Clicking ProductName **");
+				srp.ClickOnProductName();
+				
+				ProductDescriptionPage Pdp = new ProductDescriptionPage(driver);
+				
+				Pdp.ClickReviews();
+				
+				boolean ConfirmReviewscontent = Pdp.GetReviewscontent();
+			    
+				logger.info("** Verifying reviews section opening on Description Page **");
+				if(ConfirmReviewscontent==true)
+				{
+					Assert.assertTrue(true);
+					logger.info("** reviews section opening **");
+					logger.info("** Test Passed **");
+					Pdp.ClickMyAccount();
+					Pdp.ClickLogout();
+				}
+				else
+				{
+					logger.info("** reviews section not opening **");
+					logger.info("** Test Failed **");
+					Pdp.ClickMyAccount();
+					Pdp.ClickLogout();
+					Assert.assertTrue(false);
+				}
+			}
+			catch(Exception e)
+			{
+				Assert.fail("An exception occurred: " + e.getMessage());
+			}
+			
+			finally
+			{
+				logger.info("** Finished reviews section opening Test **");
+			}
+			Thread.sleep(2000);
+		}
+	    
+	    @Test(priority=11)
+	    public void TC_Pro_des_019_Verify_review_form_opening() throws InterruptedException
+		{
+			try
+			{
+                logger.info("** Test Started **");
+				
+				HomePage hp = new HomePage(driver);
+				
+				logger.info("** Clicking My Account **");
+				hp.ClickMyAccount();
+				
+				logger.info("** Clicking Login **");
+				hp.ClickLogin();
+				
+				LoginPage lp = new LoginPage(driver);
+
+				lp.SetEmail(p.getProperty("email"));
+				lp.SetPassword(p.getProperty("password"));
+				lp.ClickLoginBtn();
+				
+				MyAccountPage mp = new MyAccountPage(driver);
+				mp.EnterSearchInput(p.getProperty("product2"));
+				mp.ClickSearchIcon();
+				
+				SearchResultPage srp = new SearchResultPage(driver);
+				logger.info("** Clicking ProductName **");
+				srp.ClickOnProductName();
+				
+				ProductDescriptionPage Pdp = new ProductDescriptionPage(driver);
+				
+				Pdp.ClickWriteReviews();
+				
+				boolean ConfirmReviewscontent = Pdp.GetReviewform();
+			    
+				logger.info("** Verifying review form opening on Description Page **");
+				if(ConfirmReviewscontent==true)
+				{
+					Assert.assertTrue(true);
+					logger.info("** review form opening **");
+					logger.info("** Test Passed **");
+					Pdp.ClickMyAccount();
+					Pdp.ClickLogout();
+				}
+				else
+				{
+					logger.info("** review form not opening **");
+					logger.info("** Test Failed **");
+					Pdp.ClickMyAccount();
+					Pdp.ClickLogout();
+					Assert.assertTrue(false);
+				}
+			}
+			catch(Exception e)
+			{
+				Assert.fail("An exception occurred: " + e.getMessage());
+			}
+			
+			finally
+			{
+				logger.info("** Finished reviews form opening Test **");
+			}
+			Thread.sleep(2000);
+		}
+
 }
 

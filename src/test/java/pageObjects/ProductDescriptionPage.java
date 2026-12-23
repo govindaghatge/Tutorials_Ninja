@@ -64,6 +64,18 @@ public class ProductDescriptionPage extends PageBase
 		@FindBy(xpath="//div[@class='alert alert-success alert-dismissible']")
 		WebElement ConfirmProdAddedToCart;
 		
+		@FindBy(xpath="//a[contains(text(),'reviews')]")
+		WebElement ClkReviews;
+		
+		@FindBy(xpath="//div[@id='review']//p")
+		WebElement ChkReviewscontent;
+		
+		@FindBy(xpath="//a[text()='Write a review']")
+		WebElement ClkWriteReview;
+		
+		@FindBy(xpath="//form[@id='form-review']//h2")
+		WebElement ChkReviewform;
+		
 		public boolean ConfirmDescriptionText()
 		  {
 			   try
@@ -229,6 +241,51 @@ public class ProductDescriptionPage extends PageBase
 			   {
 				 return e.getMessage();   
 			   }
-		} 
+		 } 
 		 
+		 public void ClickReviews()
+		 {
+			 ClkReviews.click();
+		 }
+		  
+		 public boolean GetReviewscontent()
+		  {
+			   try
+			   {
+			     return ChkReviewscontent.isDisplayed();
+			   }
+			   catch(Exception e)
+			   {
+				 return false;   
+			   }
+		  }
+		 
+		 public boolean GetReviewform()
+		  {
+			   try
+			   {
+			     return ChkReviewform.isDisplayed();
+			   }
+			   catch(Exception e)
+			   {
+				 return false;   
+			   }
+		  }
+		  
+		 public void ClickWriteReviews()
+		 {
+			 ClkWriteReview.click();
+		 }
+		 
+		  public boolean GetWriteReviewsForm()
+		  {
+			   try
+			   {
+			     return ChkReviewform.isDisplayed();
+			   }
+			   catch(Exception e)
+			   {
+				 return false;   
+			   }
+		  }
 }

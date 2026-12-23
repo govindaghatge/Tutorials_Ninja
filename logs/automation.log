@@ -1,40 +1,68 @@
-2026-12-22 17:57:53 INFO  Validate_working_of_Product_description_page:485 - ** Test Started **
-2026-12-22 17:57:53 INFO  Validate_working_of_Product_description_page:489 - ** Clicking My Account **
-2026-12-22 17:57:53 INFO  Validate_working_of_Product_description_page:492 - ** Clicking Login **
-2026-12-22 17:57:56 INFO  Validate_working_of_Product_description_page:506 - ** Clicking ProductName **
-2026-12-22 17:57:57 INFO  Validate_working_of_Product_description_page:513 - ** Verifying product qunatity inputbox is present on Description Page **
-2026-12-22 17:57:57 INFO  Validate_working_of_Product_description_page:517 - ** product qunatity inputbox is present **
-2026-12-22 17:57:57 INFO  Validate_working_of_Product_description_page:518 - ** Test Passed **
-2026-12-22 17:57:57 INFO  Validate_working_of_Product_description_page:538 - ** Finished product qunatity inputbox is present on page Test **
-2026-12-22 17:58:00 INFO  Validate_working_of_Product_description_page:548 - ** Test Started **
-2026-12-22 17:58:00 INFO  Validate_working_of_Product_description_page:552 - ** Clicking My Account **
-2026-12-22 17:58:00 INFO  Validate_working_of_Product_description_page:555 - ** Clicking Login **
-2026-12-22 17:58:03 INFO  Validate_working_of_Product_description_page:569 - ** Clicking ProductName **
-2026-12-22 17:58:03 INFO  Validate_working_of_Product_description_page:576 - ** Verifying Add To Cart button is present on Description Page **
-2026-12-22 17:58:03 INFO  Validate_working_of_Product_description_page:580 - ** Add To Cart button is present **
-2026-12-22 17:58:03 INFO  Validate_working_of_Product_description_page:581 - ** Test Passed **
-2026-12-22 17:58:04 INFO  Validate_working_of_Product_description_page:601 - ** Finished Add To Cart button is present on page Test **
-2026-12-22 18:44:08 INFO  Validate_working_of_Product_description_page:485 - ** Test Started **
-2026-12-22 18:44:08 INFO  Validate_working_of_Product_description_page:489 - ** Clicking My Account **
-2026-12-22 18:44:08 INFO  Validate_working_of_Product_description_page:492 - ** Clicking Login **
-2026-12-22 18:44:11 INFO  Validate_working_of_Product_description_page:506 - ** Clicking ProductName **
-2026-12-22 18:44:12 INFO  Validate_working_of_Product_description_page:513 - ** Verifying product qunatity inputbox is present on Description Page **
-2026-12-22 18:44:12 INFO  Validate_working_of_Product_description_page:517 - ** product qunatity inputbox is present **
-2026-12-22 18:44:12 INFO  Validate_working_of_Product_description_page:518 - ** Test Passed **
-2026-12-22 18:44:13 INFO  Validate_working_of_Product_description_page:538 - ** Finished product qunatity inputbox is present on page Test **
-2026-12-22 18:44:15 INFO  Validate_working_of_Product_description_page:548 - ** Test Started **
-2026-12-22 18:44:15 INFO  Validate_working_of_Product_description_page:552 - ** Clicking My Account **
-2026-12-22 18:44:15 INFO  Validate_working_of_Product_description_page:555 - ** Clicking Login **
-2026-12-22 18:44:17 INFO  Validate_working_of_Product_description_page:569 - ** Clicking ProductName **
-2026-12-22 18:44:17 INFO  Validate_working_of_Product_description_page:576 - ** Verifying Add To Cart button is present on Description Page **
-2026-12-22 18:44:17 INFO  Validate_working_of_Product_description_page:580 - ** Add To Cart button is present **
-2026-12-22 18:44:17 INFO  Validate_working_of_Product_description_page:581 - ** Test Passed **
-2026-12-22 18:44:18 INFO  Validate_working_of_Product_description_page:601 - ** Finished Add To Cart button is present on page Test **
-2026-12-22 18:44:20 INFO  Validate_working_of_Product_description_page:611 - ** Test Started **
-2026-12-22 18:44:20 INFO  Validate_working_of_Product_description_page:615 - ** Clicking My Account **
-2026-12-22 18:44:20 INFO  Validate_working_of_Product_description_page:618 - ** Clicking Login **
-2026-12-22 18:44:22 INFO  Validate_working_of_Product_description_page:632 - ** Clicking ProductName **
-2026-12-22 18:44:22 INFO  Validate_working_of_Product_description_page:641 - ** Verifying Product Added To Cart on Description Page **
-2026-12-22 18:44:22 INFO  Validate_working_of_Product_description_page:645 - ** Product Added To Cart **
-2026-12-22 18:44:22 INFO  Validate_working_of_Product_description_page:646 - ** Test Passed **
-2026-12-22 18:44:23 INFO  Validate_working_of_Product_description_page:666 - ** Finished Product Added To Cart Test **
+2026-12-23 17:20:04 INFO  Validate_working_of_Product_description_page:548 - ** Test Started **
+2026-12-23 17:20:04 INFO  Validate_working_of_Product_description_page:552 - ** Clicking My Account **
+2026-12-23 17:20:04 INFO  Validate_working_of_Product_description_page:555 - ** Clicking Login **
+2026-12-23 17:20:07 INFO  Validate_working_of_Product_description_page:569 - ** Clicking ProductName **
+2026-12-23 17:20:08 INFO  Validate_working_of_Product_description_page:576 - ** Verifying Add To Cart button is present on Description Page **
+2026-12-23 17:20:08 INFO  Validate_working_of_Product_description_page:580 - ** Add To Cart button is present **
+2026-12-23 17:20:08 INFO  Validate_working_of_Product_description_page:581 - ** Test Passed **
+2026-12-23 17:20:08 INFO  Validate_working_of_Product_description_page:601 - ** Finished Add To Cart button is present on page Test **
+2026-12-23 17:20:10 INFO  Validate_working_of_Product_description_page:611 - ** Test Started **
+2026-12-23 17:20:10 INFO  Validate_working_of_Product_description_page:615 - ** Clicking My Account **
+2026-12-23 17:20:10 INFO  Validate_working_of_Product_description_page:618 - ** Clicking Login **
+2026-12-23 17:20:13 INFO  Validate_working_of_Product_description_page:666 - ** Finished Product Added To Cart Test **
+2026-12-23 17:20:13 INFO  Validate_working_of_Product_description_page:676 - ** Test Started **
+2026-12-23 17:20:13 INFO  Validate_working_of_Product_description_page:680 - ** Clicking My Account **
+2026-12-23 17:20:13 INFO  Validate_working_of_Product_description_page:683 - ** Clicking Login **
+2026-12-23 17:20:33 INFO  Validate_working_of_Product_description_page:731 - ** Finished reviews section opening Test **
+2026-12-23 17:20:33 INFO  Validate_working_of_Product_description_page:741 - ** Test Started **
+2026-12-23 17:20:33 INFO  Validate_working_of_Product_description_page:745 - ** Clicking My Account **
+2026-12-23 17:20:33 INFO  Validate_working_of_Product_description_page:748 - ** Clicking Login **
+2026-12-23 17:20:53 INFO  Validate_working_of_Product_description_page:796 - ** Finished reviews form opening Test **
+2026-12-23 17:28:00 INFO  Validate_working_of_Product_description_page:548 - ** Test Started **
+2026-12-23 17:28:00 INFO  Validate_working_of_Product_description_page:552 - ** Clicking My Account **
+2026-12-23 17:28:00 INFO  Validate_working_of_Product_description_page:555 - ** Clicking Login **
+2026-12-23 17:28:03 INFO  Validate_working_of_Product_description_page:569 - ** Clicking ProductName **
+2026-12-23 17:28:04 INFO  Validate_working_of_Product_description_page:576 - ** Verifying Add To Cart button is present on Description Page **
+2026-12-23 17:28:04 INFO  Validate_working_of_Product_description_page:580 - ** Add To Cart button is present **
+2026-12-23 17:28:04 INFO  Validate_working_of_Product_description_page:581 - ** Test Passed **
+2026-12-23 17:28:04 INFO  Validate_working_of_Product_description_page:601 - ** Finished Add To Cart button is present on page Test **
+2026-12-23 17:28:06 INFO  Validate_working_of_Product_description_page:611 - ** Test Started **
+2026-12-23 17:28:06 INFO  Validate_working_of_Product_description_page:615 - ** Clicking My Account **
+2026-12-23 17:28:06 INFO  Validate_working_of_Product_description_page:618 - ** Clicking Login **
+2026-12-23 17:28:09 INFO  Validate_working_of_Product_description_page:632 - ** Clicking ProductName **
+2026-12-23 17:28:09 INFO  Validate_working_of_Product_description_page:641 - ** Verifying Product Added To Cart on Description Page **
+2026-12-23 17:28:09 INFO  Validate_working_of_Product_description_page:645 - ** Product Added To Cart **
+2026-12-23 17:28:09 INFO  Validate_working_of_Product_description_page:646 - ** Test Passed **
+2026-12-23 17:28:10 INFO  Validate_working_of_Product_description_page:666 - ** Finished Product Added To Cart Test **
+2026-12-23 17:28:12 INFO  Validate_working_of_Product_description_page:676 - ** Test Started **
+2026-12-23 17:28:12 INFO  Validate_working_of_Product_description_page:680 - ** Clicking My Account **
+2026-12-23 17:28:12 INFO  Validate_working_of_Product_description_page:683 - ** Clicking Login **
+2026-12-23 17:28:14 INFO  Validate_working_of_Product_description_page:731 - ** Finished reviews section opening Test **
+2026-12-23 17:28:14 INFO  Validate_working_of_Product_description_page:741 - ** Test Started **
+2026-12-23 17:28:14 INFO  Validate_working_of_Product_description_page:745 - ** Clicking My Account **
+2026-12-23 17:28:14 INFO  Validate_working_of_Product_description_page:748 - ** Clicking Login **
+2026-12-23 17:28:34 INFO  Validate_working_of_Product_description_page:796 - ** Finished reviews form opening Test **
+2026-12-23 17:33:47 INFO  Validate_working_of_Product_description_page:611 - ** Test Started **
+2026-12-23 17:33:47 INFO  Validate_working_of_Product_description_page:615 - ** Clicking My Account **
+2026-12-23 17:33:48 INFO  Validate_working_of_Product_description_page:618 - ** Clicking Login **
+2026-12-23 17:33:50 INFO  Validate_working_of_Product_description_page:632 - ** Clicking ProductName **
+2026-12-23 17:33:51 INFO  Validate_working_of_Product_description_page:641 - ** Verifying Product Added To Cart on Description Page **
+2026-12-23 17:33:51 INFO  Validate_working_of_Product_description_page:645 - ** Product Added To Cart **
+2026-12-23 17:33:51 INFO  Validate_working_of_Product_description_page:646 - ** Test Passed **
+2026-12-23 17:33:52 INFO  Validate_working_of_Product_description_page:666 - ** Finished Product Added To Cart Test **
+2026-12-23 17:33:54 INFO  Validate_working_of_Product_description_page:676 - ** Test Started **
+2026-12-23 17:33:54 INFO  Validate_working_of_Product_description_page:680 - ** Clicking My Account **
+2026-12-23 17:33:54 INFO  Validate_working_of_Product_description_page:683 - ** Clicking Login **
+2026-12-23 17:33:56 INFO  Validate_working_of_Product_description_page:697 - ** Clicking ProductName **
+2026-12-23 17:33:57 INFO  Validate_working_of_Product_description_page:706 - ** Verifying reviews section opening on Description Page **
+2026-12-23 17:33:57 INFO  Validate_working_of_Product_description_page:710 - ** reviews section opening **
+2026-12-23 17:33:57 INFO  Validate_working_of_Product_description_page:711 - ** Test Passed **
+2026-12-23 17:33:57 INFO  Validate_working_of_Product_description_page:731 - ** Finished reviews section opening Test **
+2026-12-23 17:33:59 INFO  Validate_working_of_Product_description_page:741 - ** Test Started **
+2026-12-23 17:33:59 INFO  Validate_working_of_Product_description_page:745 - ** Clicking My Account **
+2026-12-23 17:33:59 INFO  Validate_working_of_Product_description_page:748 - ** Clicking Login **
+2026-12-23 17:34:02 INFO  Validate_working_of_Product_description_page:762 - ** Clicking ProductName **
+2026-12-23 17:34:02 INFO  Validate_working_of_Product_description_page:771 - ** Verifying review form opening on Description Page **
+2026-12-23 17:34:02 INFO  Validate_working_of_Product_description_page:775 - ** review form opening **
+2026-12-23 17:34:02 INFO  Validate_working_of_Product_description_page:776 - ** Test Passed **
+2026-12-23 17:34:03 INFO  Validate_working_of_Product_description_page:796 - ** Finished reviews form opening Test **

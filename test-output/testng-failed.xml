@@ -10,11 +10,10 @@
     <classes>
       <class name="testCases.Validate_working_of_Product_description_page">
         <methods>
-          <include name="TC_Pro_des_013_Verify_product_comparision_functionality_is_working_on_page"/>
-          <include name="TC_Pro_des_012_Verify_product_comparison_functionality_Present"/>
+          <include name="TC_Pro_des_018_Verify_reviews_section_opening"/>
+          <include name="TC_Pro_des_019_Verify_review_form_opening"/>
           <include name="tearDown"/>
           <include name="Setup"/>
-          <include name="TC_Pro_des_014_Verify_product_qunatity_inputbox_is_present_on_page"/>
         </methods>
       </class> <!-- testCases.Validate_working_of_Product_description_page -->
     </classes>
