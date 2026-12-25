@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Testng</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>3/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>10/3/0</td>
 </tr><tr>
-<td>Started on:</td><td>Wed Dec 23 17:33:44 IST 2026</td>
+<td>Started on:</td><td>Fri Dec 25 15:23:48 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>21 seconds (21399 ms)</td>
+<tr><td>Total time:</td><td>149 seconds (149257 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,6 +67,169 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_020_Verify_user_is_able_to_submit_review()'><b>TC_Pro_des_020_Verify_user_is_able_to_submit_review</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
+<td><div><pre>java.lang.AssertionError: An exception occurred: Expected condition failed: waiting for condition (visibility of element found by By.xpath: //a[text()=&apos;Login&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//a[text()=&apos;Login&apos;]&quot;}.) to be refreshed
+(tried for 20 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52033}, goog:processID: 4952, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52033/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9bd364515a0bac58a5b667daf2ee56bc
+	at testCases.Validate_working_of_Product_description_page.TC_Pro_des_020_Verify_user_is_able_to_submit_review(Validate_working_of_Product_description_page.java:860)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 26 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1212098670", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1212098670'><pre>java.lang.AssertionError: An exception occurred: Expected condition failed: waiting for condition (visibility of element found by By.xpath: //a[text()=&apos;Login&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//a[text()=&apos;Login&apos;]&quot;}.) to be refreshed
+(tried for 20 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52033}, goog:processID: 4952, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52033/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9bd364515a0bac58a5b667daf2ee56bc
+	at org.testng.Assert.fail(Assert.java:111)
+	at testCases.Validate_working_of_Product_description_page.TC_Pro_des_020_Verify_user_is_able_to_submit_review(Validate_working_of_Product_description_page.java:860)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>20</td>
+<td>testCases.Validate_working_of_Product_description_page@49438269</td></tr>
+<tr>
+<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_019_Verify_review_form_opening()'><b>TC_Pro_des_019_Verify_review_form_opening</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
+<td><div><pre>java.lang.AssertionError: An exception occurred: Expected condition failed: waiting for condition (visibility of element found by By.xpath: //a[text()=&apos;Login&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//a[text()=&apos;Login&apos;]&quot;}.) to be refreshed
+(tried for 20 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52033}, goog:processID: 4952, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52033/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9bd364515a0bac58a5b667daf2ee56bc
+	at testCases.Validate_working_of_Product_description_page.TC_Pro_des_019_Verify_review_form_opening(Validate_working_of_Product_description_page.java:791)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 26 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace90628418", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace90628418'><pre>java.lang.AssertionError: An exception occurred: Expected condition failed: waiting for condition (visibility of element found by By.xpath: //a[text()=&apos;Login&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//a[text()=&apos;Login&apos;]&quot;}.) to be refreshed
+(tried for 20 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52033}, goog:processID: 4952, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52033/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9bd364515a0bac58a5b667daf2ee56bc
+	at org.testng.Assert.fail(Assert.java:111)
+	at testCases.Validate_working_of_Product_description_page.TC_Pro_des_019_Verify_review_form_opening(Validate_working_of_Product_description_page.java:791)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>20</td>
+<td>testCases.Validate_working_of_Product_description_page@49438269</td></tr>
+<tr>
+<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_018_Verify_reviews_section_opening()'><b>TC_Pro_des_018_Verify_reviews_section_opening</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
+<td><div><pre>java.lang.AssertionError: An exception occurred: unknown error: unhandled inspector error: {&quot;code&quot;:-32000,&quot;message&quot;:&quot;Node with given id does not belong to the document&quot;}
+  (Session info: chrome=159.0.8154.113)
+Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9bd364515a0bac58a5b667daf2ee56bc, isElementDisplayed {id=f.D6AC8D92F5ADC80E8F59FCFD80E3C52A.d.A10D7892A88D4D93489EFFE755E55423.e.7568}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52033}, goog:processID: 4952, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52033/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (9bd364515a0bac58a5b667daf2ee56bc)] -&gt; xpath: //input[@type=&apos;text&apos;]]
+Session ID: 9bd364515a0bac58a5b667daf2ee56bc
+	at testCases.Validate_working_of_Product_description_page.TC_Pro_des_018_Verify_reviews_section_opening(Validate_working_of_Product_description_page.java:726)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 26 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2016442966", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2016442966'><pre>java.lang.AssertionError: An exception occurred: unknown error: unhandled inspector error: {&quot;code&quot;:-32000,&quot;message&quot;:&quot;Node with given id does not belong to the document&quot;}
+  (Session info: chrome=159.0.8154.113)
+Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9bd364515a0bac58a5b667daf2ee56bc, isElementDisplayed {id=f.D6AC8D92F5ADC80E8F59FCFD80E3C52A.d.A10D7892A88D4D93489EFFE755E55423.e.7568}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\asus\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52033}, goog:processID: 4952, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52033/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (9bd364515a0bac58a5b667daf2ee56bc)] -&gt; xpath: //input[@type=&apos;text&apos;]]
+Session ID: 9bd364515a0bac58a5b667daf2ee56bc
+	at org.testng.Assert.fail(Assert.java:111)
+	at testCases.Validate_working_of_Product_description_page.TC_Pro_des_018_Verify_reviews_section_opening(Validate_working_of_Product_description_page.java:726)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>1</td>
+<td>testCases.Validate_working_of_Product_description_page@49438269</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,20 +239,55 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
+<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_011_Verify_product_added_to_wishlist()'><b>TC_Pro_des_011_Verify_product_added_to_wishlist</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
+<td></td>
+<td>10</td>
+<td>testCases.Validate_working_of_Product_description_page@49438269</td></tr>
+<tr>
+<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_013_Verify_product_comparision_functionality_is_working_on_page()'><b>TC_Pro_des_013_Verify_product_comparision_functionality_is_working_on_page</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
+<td></td>
+<td>6</td>
+<td>testCases.Validate_working_of_Product_description_page@49438269</td></tr>
+<tr>
+<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_016_Verify_Add_To_Cart_button_is_present_on_page()'><b>TC_Pro_des_016_Verify_Add_To_Cart_button_is_present_on_page</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
+<td></td>
+<td>5</td>
+<td>testCases.Validate_working_of_Product_description_page@49438269</td></tr>
+<tr>
+<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_010_Verify_Add_to_wishlist_option_is_present_on_page()'><b>TC_Pro_des_010_Verify_Add_to_wishlist_option_is_present_on_page</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
+<td></td>
+<td>6</td>
+<td>testCases.Validate_working_of_Product_description_page@49438269</td></tr>
+<tr>
+<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_012_Verify_product_comparison_functionality_Present()'><b>TC_Pro_des_012_Verify_product_comparison_functionality_Present</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
+<td></td>
+<td>8</td>
+<td>testCases.Validate_working_of_Product_description_page@49438269</td></tr>
+<tr>
+<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_007_Verify_description_section_is_present_on_the_page()'><b>TC_Pro_des_007_Verify_description_section_is_present_on_the_page</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
+<td></td>
+<td>8</td>
+<td>testCases.Validate_working_of_Product_description_page@49438269</td></tr>
+<tr>
+<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_009_Verify_product_name_details_pricing_on_page()'><b>TC_Pro_des_009_Verify_product_name_details_pricing_on_page</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
+<td></td>
+<td>8</td>
+<td>testCases.Validate_working_of_Product_description_page@49438269</td></tr>
+<tr>
 <td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_017_Verify_Product_Added_To_Cart()'><b>TC_Pro_des_017_Verify_Product_Added_To_Cart</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
 <td></td>
 <td>6</td>
-<td>testCases.Validate_working_of_Product_description_page@4d1c00d0</td></tr>
+<td>testCases.Validate_working_of_Product_description_page@49438269</td></tr>
 <tr>
-<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_019_Verify_review_form_opening()'><b>TC_Pro_des_019_Verify_review_form_opening</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
+<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_014_Verify_product_qunatity_inputbox_is_present_on_page()'><b>TC_Pro_des_014_Verify_product_qunatity_inputbox_is_present_on_page</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
 <td></td>
-<td>5</td>
-<td>testCases.Validate_working_of_Product_description_page@4d1c00d0</td></tr>
+<td>8</td>
+<td>testCases.Validate_working_of_Product_description_page@49438269</td></tr>
 <tr>
-<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_018_Verify_reviews_section_opening()'><b>TC_Pro_des_018_Verify_reviews_section_opening</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
+<td title='testCases.Validate_working_of_Product_description_page.TC_Pro_des_001_Verify_product_description_is_matching_with_searched_product()'><b>TC_Pro_des_001_Verify_product_description_is_matching_with_searched_product</b><br>Test class: testCases.Validate_working_of_Product_description_page</td>
 <td></td>
-<td>5</td>
-<td>testCases.Validate_working_of_Product_description_page@4d1c00d0</td></tr>
+<td>13</td>
+<td>testCases.Validate_working_of_Product_description_page@49438269</td></tr>
 </table><p>
 </body>
 </html>

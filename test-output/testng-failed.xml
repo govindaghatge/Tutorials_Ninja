@@ -11,6 +11,7 @@
       <class name="testCases.Validate_working_of_Product_description_page">
         <methods>
           <include name="TC_Pro_des_018_Verify_reviews_section_opening"/>
+          <include name="TC_Pro_des_020_Verify_user_is_able_to_submit_review"/>
           <include name="TC_Pro_des_019_Verify_review_form_opening"/>
           <include name="tearDown"/>
           <include name="Setup"/>

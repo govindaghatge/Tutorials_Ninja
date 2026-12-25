@@ -76,6 +76,21 @@ public class ProductDescriptionPage extends PageBase
 		@FindBy(xpath="//form[@id='form-review']//h2")
 		WebElement ChkReviewform;
 		
+		@FindBy(xpath="//input[@name='name']")
+		WebElement txtName;
+		
+		@FindBy(xpath="//textarea[@name='text']")
+		WebElement txtReview;
+		
+		@FindBy(xpath="(//div[@class='col-sm-12']//input)[5]")
+		WebElement SelRating;
+		
+		@FindBy(xpath="//button[@id='button-review']")
+		WebElement ClkContinueBtn;
+		
+		@FindBy(xpath="//div[@class='alert alert-success alert-dismissible']")
+		WebElement ConfirmReviewformSubmission;
+		
 		public boolean ConfirmDescriptionText()
 		  {
 			   try
@@ -288,4 +303,37 @@ public class ProductDescriptionPage extends PageBase
 				 return false;   
 			   }
 		  }
+		  
+		  public void SetName(String FormName)
+		  {
+			  txtName.sendKeys(FormName);
+		  }
+		  
+		  public void SetReview(String FormReview)
+		  {
+			  txtReview.sendKeys(FormReview);
+		  }
+		  
+		  public void SelectRating()
+			 {
+			  SelRating.click();
+			 }
+		  
+		  public void ClickContinueBtn()
+			 {
+			  ClkContinueBtn.click();
+			 }
+		  
+		  public String GetReviewformMsg()
+			 {
+				   try
+				   {
+				     return ConfirmReviewformSubmission.getText();
+				   }
+				   catch(Exception e)
+				   {
+					 return e.getMessage();   
+				   }
+			 } 
+			 
 }
